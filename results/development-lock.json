@@ -1,0 +1,42 @@
+{
+  "schema": "evidence-loom/development-lock-v1",
+  "freeze_sha256": "8a54fcbcd4f926e2ebc8b5664ea0a72f35de2cebd5abf5b44ecd874cd1c0d1c9",
+  "files": [
+    {
+      "path": "results/models.json",
+      "sha256": "f71a27772172d3b8132b1f4924951745a6629980e50dfec475e1328c4312ab57"
+    },
+    {
+      "path": "results/selection.json",
+      "sha256": "bc533913c53a3c6a3d4078a55053e4e54200e6a7ef61e6cf4c6d5a4b53fce33e"
+    },
+    {
+      "path": "results/fit-units.jsonl.gz",
+      "sha256": "c67ed5ed6bd39b3583d1c08eef13e63fb044cacdffb2ea5ae55ce7b9110d2058"
+    },
+    {
+      "path": "results/development-units.jsonl.gz",
+      "sha256": "c8b09c87d8af78f7cdd3d32e4649cc42d946280e0a71e31cf93be0fae65d3bb5"
+    },
+    {
+      "path": "results/fit-sources.json",
+      "sha256": "d1f9656af6dbbffd8c7aafa6f58deb593c789d3c0d48cff060ec54e2f89d3a14"
+    },
+    {
+      "path": "results/development-sources.json",
+      "sha256": "5f2aa826a5d176fe50de84c87514c87f4848b09c2030494e7a5fbd27bf0084d9"
+    },
+    {
+      "path": "results/development-policy-sources.json",
+      "sha256": "b8c81854fcc7128a1522981231d12eba31f7e20439a578072ee087803c6e36a7"
+    },
+    {
+      "path": "results/development-predictions.jsonl.gz",
+      "sha256": "38b683868479765a74e53c1a29e99e521e91e8860a20d38a4e9ac9168168c651"
+    }
+  ],
+  "independent_validation": {
+    "path": "results/development-validation.json",
+    "sha256": "6afa4e631cdc1b73bc7717b424dadbf930129d563c2e33275ef3fb94fbcdf921"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "passed": true,
+  "phase": "development",
+  "freeze_sha256": "8a54fcbcd4f926e2ebc8b5664ea0a72f35de2cebd5abf5b44ecd874cd1c0d1c9",
+  "artifacts": {
+    "results/models.json": "f71a27772172d3b8132b1f4924951745a6629980e50dfec475e1328c4312ab57",
+    "results/selection.json": "bc533913c53a3c6a3d4078a55053e4e54200e6a7ef61e6cf4c6d5a4b53fce33e",
+    "results/fit-units.jsonl.gz": "c67ed5ed6bd39b3583d1c08eef13e63fb044cacdffb2ea5ae55ce7b9110d2058",
+    "results/development-units.jsonl.gz": "c8b09c87d8af78f7cdd3d32e4649cc42d946280e0a71e31cf93be0fae65d3bb5",
+    "results/fit-sources.json": "d1f9656af6dbbffd8c7aafa6f58deb593c789d3c0d48cff060ec54e2f89d3a14",
+    "results/development-sources.json": "5f2aa826a5d176fe50de84c87514c87f4848b09c2030494e7a5fbd27bf0084d9",
+    "results/development-policy-sources.json": "b8c81854fcc7128a1522981231d12eba31f7e20439a578072ee087803c6e36a7",
+    "results/development-predictions.jsonl.gz": "38b683868479765a74e53c1a29e99e521e91e8860a20d38a4e9ac9168168c651"
+  },
+  "raw_source_parity": {
+    "status": "passed",
+    "source_groups_checked": 839,
+    "units_and_all_features_checked": 46989,
+    "raw_sha256": {
+      "source_info.jsonl": "0dffc26ea9f3c1c3d7c7e8336b56ef1646e3cec876edffcca3c9c624d12d578b",
+      "response.jsonl": "e4c2e4ac24fff676d8984cc61c35d791612fadc58015335d97dd632375e18073"
+    },
+    "method": "Independent Unicode boundaries, character-union masks and scalar set/gram features; no producer imports."
+  },
+  "frozen_private_inputs_absent": [],
+  "source_groups_checked": {
+    "fit": 587,
+    "development": 252
+  },
+  "units_checked": {
+    "fit": 33152,
+    "development": 13837
+  },
+  "numeric_absolute_tolerance": 1e-10,
+  "numeric_relative_tolerance": 1e-10,
+  "stationarity_limit": 1.0001e-08,
+  "independent_report_sealed": false,
+  "development_gate_committed_checked": false,
+  "all_twelve_models_checked": true,
+  "scalar_stationarity": {
+    "evidence": {
+      "0.001": 2.434059193350685e-11,
+      "0.01": 7.897662385181192e-11,
+      "0.1": 2.167172638756935e-11,
+      "1.0": 5.285965754748128e-11
+    },
+    "extension": {
+      "0.001": 3.294789007596277e-11,
+      "0.01": 1.5189309879315438e-10,
+      "0.1": 4.043032745943259e-10,
+      "1.0": 5.754539706773868e-10
+    },
+    "variation": {
+      "0.001": 1.4328642547641046e-11,
+      "0.01": 7.110487372508079e-11,
+      "0.1": 4.949061876342227e-12,
+      "1.0": 4.813398751614888e-12
+    }
+  },
+  "development_selected_control": "evidence",
+  "chosen_lambda": {
+    "evidence": "0.001",
+    "extension": "0.001",
+    "variation": "0.001"
+  },
+  "development_policy_source_records_checked": 2268,
+  "scope": "Independent scalar fit/scaling/prediction, exact manifest/queue/budget/gold/count and summary reconstruction. Raw source parity is explicitly scoped; no optimizer, provider, native grouping or producer code was imported."
+}

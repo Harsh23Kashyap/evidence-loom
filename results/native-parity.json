@@ -1,0 +1,35 @@
+{
+  "status": "pass",
+  "scope": "Released saved-output identity, round-trip and native/scalar grouping-score parity",
+  "native_module_sha256": "9464feaaaf3f253bdf44bea3352e0b358dbbcd95e45f4a84a7bdfc1bb0534643",
+  "runtime": "v24.4.0",
+  "datasets": [
+    {
+      "name": "no-key-starter.cforge",
+      "response_objects": 24,
+      "outputs": 24,
+      "source_sha256": "7d9f5d27433e508db1cc07d6bfba012c1a1de3ffa0dcc29a84ab4940dc7ba720"
+    },
+    {
+      "name": "evaluate-rag-pipeline.cfzip",
+      "response_objects": 20,
+      "outputs": 20,
+      "source_sha256": "68c67a52c14bc03345ff6cc100cb6021133141147913d492dd9313f5e30502a3"
+    },
+    {
+      "name": "chainforge-docs.cfzip",
+      "response_objects": 20,
+      "outputs": 20,
+      "source_sha256": "d658d22ce7eb70971d5fcf7af3cce4adbd98453ecc6c84c36bfb2362d01fde07"
+    },
+    {
+      "name": "RAGTruth-QA-association-only",
+      "response_objects": 5934,
+      "outputs": 5934,
+      "source_sha256": "e4c2e4ac24fff676d8984cc61c35d791612fadc58015335d97dd632375e18073"
+    }
+  ],
+  "native_raw_output_sha256": "ca57fcb6cc2089f9efc80a340220945a5c9d447dde1ee63f0887290d0abca263",
+  "sentinel_note": "RAGTruth scores are deterministic association sentinels, not predictions, correctness or measured stats.",
+  "limits": "Text-only selected arrays; no Flask, storage import, provider/evaluator calls, human study, or historical-release parity."
+}
