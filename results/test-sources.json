@@ -1,0 +1,4652 @@
+[
+  {
+    "source_id": "15454",
+    "response_ids": [
+      "15199",
+      "15198",
+      "15202",
+      "15203",
+      "15201",
+      "15200"
+    ],
+    "gold_total": 287,
+    "without_implicit_total": 153,
+    "all_chars": 3233,
+    "response_chars": [
+      390,
+      643,
+      440,
+      587,
+      756,
+      417
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      287,
+      0
+    ],
+    "gold_outside_units": 1
+  },
+  {
+    "source_id": "12308",
+    "response_ids": [
+      "16897",
+      "16896",
+      "16900",
+      "16901",
+      "16899",
+      "16898"
+    ],
+    "gold_total": 40,
+    "without_implicit_total": 0,
+    "all_chars": 4979,
+    "response_chars": [
+      670,
+      756,
+      588,
+      1029,
+      1105,
+      831
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      40
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15164",
+    "response_ids": [
+      "13465",
+      "13464",
+      "13468",
+      "13469",
+      "13467",
+      "13466"
+    ],
+    "gold_total": 170,
+    "without_implicit_total": 60,
+    "all_chars": 3642,
+    "response_chars": [
+      471,
+      454,
+      753,
+      657,
+      879,
+      428
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      170,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "14360",
+    "response_ids": [
+      "12259",
+      "12258",
+      "12262",
+      "12263",
+      "12261",
+      "12260"
+    ],
+    "gold_total": 625,
+    "without_implicit_total": 625,
+    "all_chars": 4564,
+    "response_chars": [
+      90,
+      630,
+      973,
+      1028,
+      1375,
+      468
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      120,
+      0,
+      335,
+      170
+    ],
+    "gold_outside_units": 24
+  },
+  {
+    "source_id": "12177",
+    "response_ids": [
+      "16117",
+      "16116",
+      "16120",
+      "16121",
+      "16119",
+      "16118"
+    ],
+    "gold_total": 162,
+    "without_implicit_total": 94,
+    "all_chars": 2903,
+    "response_chars": [
+      419,
+      447,
+      581,
+      379,
+      672,
+      405
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      162,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15371",
+    "response_ids": [
+      "14701",
+      "14700",
+      "14704",
+      "14705",
+      "14703",
+      "14702"
+    ],
+    "gold_total": 184,
+    "without_implicit_total": 184,
+    "all_chars": 4105,
+    "response_chars": [
+      557,
+      346,
+      905,
+      659,
+      1051,
+      587
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      184
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15254",
+    "response_ids": [
+      "14005",
+      "14004",
+      "14008",
+      "14009",
+      "14007",
+      "14006"
+    ],
+    "gold_total": 12,
+    "without_implicit_total": 12,
+    "all_chars": 3616,
+    "response_chars": [
+      383,
+      590,
+      1047,
+      569,
+      882,
+      145
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      12,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15438",
+    "response_ids": [
+      "15103",
+      "15102",
+      "15106",
+      "15107",
+      "15105",
+      "15104"
+    ],
+    "gold_total": 104,
+    "without_implicit_total": 104,
+    "all_chars": 5371,
+    "response_chars": [
+      694,
+      774,
+      1257,
+      698,
+      936,
+      1012
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      82,
+      0,
+      0,
+      22
+    ],
+    "gold_outside_units": 1
+  },
+  {
+    "source_id": "14375",
+    "response_ids": [
+      "12343",
+      "12342",
+      "12346",
+      "12347",
+      "12345",
+      "12344"
+    ],
+    "gold_total": 223,
+    "without_implicit_total": 223,
+    "all_chars": 4740,
+    "response_chars": [
+      580,
+      799,
+      876,
+      701,
+      1270,
+      514
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      223,
+      0
+    ],
+    "gold_outside_units": 1
+  },
+  {
+    "source_id": "15206",
+    "response_ids": [
+      "13717",
+      "13716",
+      "13720",
+      "13721",
+      "13719",
+      "13718"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 4822,
+    "response_chars": [
+      880,
+      811,
+      839,
+      793,
+      1100,
+      399
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15402",
+    "response_ids": [
+      "14887",
+      "14886",
+      "14890",
+      "14891",
+      "14889",
+      "14888"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 2140,
+    "response_chars": [
+      41,
+      457,
+      572,
+      444,
+      585,
+      41
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15238",
+    "response_ids": [
+      "13909",
+      "13908",
+      "13912",
+      "13913",
+      "13911",
+      "13910"
+    ],
+    "gold_total": 231,
+    "without_implicit_total": 0,
+    "all_chars": 5322,
+    "response_chars": [
+      580,
+      698,
+      1128,
+      1134,
+      1217,
+      565
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      231
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15138",
+    "response_ids": [
+      "13309",
+      "13308",
+      "13312",
+      "13313",
+      "13311",
+      "13310"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 3843,
+    "response_chars": [
+      567,
+      551,
+      634,
+      621,
+      999,
+      471
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15111",
+    "response_ids": [
+      "13153",
+      "13152",
+      "13156",
+      "13157",
+      "13155",
+      "13154"
+    ],
+    "gold_total": 963,
+    "without_implicit_total": 784,
+    "all_chars": 4076,
+    "response_chars": [
+      267,
+      566,
+      911,
+      606,
+      1056,
+      670
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      420,
+      7,
+      536,
+      0
+    ],
+    "gold_outside_units": 5
+  },
+  {
+    "source_id": "15339",
+    "response_ids": [
+      "14509",
+      "14508",
+      "14512",
+      "14513",
+      "14511",
+      "14510"
+    ],
+    "gold_total": 74,
+    "without_implicit_total": 74,
+    "all_chars": 3968,
+    "response_chars": [
+      512,
+      570,
+      772,
+      541,
+      974,
+      599
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      74,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15576",
+    "response_ids": [
+      "15925",
+      "15924",
+      "15928",
+      "15929",
+      "15927",
+      "15926"
+    ],
+    "gold_total": 270,
+    "without_implicit_total": 0,
+    "all_chars": 1626,
+    "response_chars": [
+      158,
+      164,
+      200,
+      299,
+      437,
+      368
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      108,
+      162,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "14405",
+    "response_ids": [
+      "12523",
+      "12522",
+      "12526",
+      "12527",
+      "12525",
+      "12524"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 2949,
+    "response_chars": [
+      378,
+      334,
+      599,
+      510,
+      579,
+      549
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15583",
+    "response_ids": [
+      "15967",
+      "15966",
+      "15970",
+      "15971",
+      "15969",
+      "15968"
+    ],
+    "gold_total": 96,
+    "without_implicit_total": 96,
+    "all_chars": 2255,
+    "response_chars": [
+      110,
+      74,
+      551,
+      750,
+      729,
+      41
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      96,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "12167",
+    "response_ids": [
+      "16057",
+      "16056",
+      "16060",
+      "16061",
+      "16059",
+      "16058"
+    ],
+    "gold_total": 213,
+    "without_implicit_total": 213,
+    "all_chars": 2191,
+    "response_chars": [
+      207,
+      294,
+      578,
+      459,
+      356,
+      297
+    ],
+    "gold_by_response": [
+      0,
+      99,
+      114,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15466",
+    "response_ids": [
+      "15271",
+      "15270",
+      "15274",
+      "15275",
+      "15273",
+      "15272"
+    ],
+    "gold_total": 117,
+    "without_implicit_total": 117,
+    "all_chars": 2393,
+    "response_chars": [
+      176,
+      344,
+      399,
+      363,
+      862,
+      249
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      117,
+      0
+    ],
+    "gold_outside_units": 1
+  },
+  {
+    "source_id": "15286",
+    "response_ids": [
+      "14197",
+      "14196",
+      "14200",
+      "14201",
+      "14199",
+      "14198"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 3673,
+    "response_chars": [
+      310,
+      698,
+      875,
+      546,
+      801,
+      443
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "12300",
+    "response_ids": [
+      "16849",
+      "16848",
+      "16852",
+      "16853",
+      "16851",
+      "16850"
+    ],
+    "gold_total": 457,
+    "without_implicit_total": 457,
+    "all_chars": 4571,
+    "response_chars": [
+      452,
+      448,
+      798,
+      1072,
+      1223,
+      578
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      129,
+      192,
+      136,
+      0
+    ],
+    "gold_outside_units": 1
+  },
+  {
+    "source_id": "15453",
+    "response_ids": [
+      "15193",
+      "15192",
+      "15196",
+      "15197",
+      "15195",
+      "15194"
+    ],
+    "gold_total": 110,
+    "without_implicit_total": 110,
+    "all_chars": 2683,
+    "response_chars": [
+      41,
+      453,
+      281,
+      605,
+      1262,
+      41
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      110,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15275",
+    "response_ids": [
+      "14131",
+      "14130",
+      "14134",
+      "14135",
+      "14133",
+      "14132"
+    ],
+    "gold_total": 599,
+    "without_implicit_total": 599,
+    "all_chars": 3599,
+    "response_chars": [
+      229,
+      582,
+      639,
+      702,
+      894,
+      553
+    ],
+    "gold_by_response": [
+      27,
+      0,
+      149,
+      134,
+      289,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "14318",
+    "response_ids": [
+      "12013",
+      "12012",
+      "12016",
+      "12017",
+      "12015",
+      "12014"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 3775,
+    "response_chars": [
+      477,
+      649,
+      676,
+      643,
+      631,
+      699
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15288",
+    "response_ids": [
+      "14209",
+      "14208",
+      "14212",
+      "14213",
+      "14211",
+      "14210"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 2155,
+    "response_chars": [
+      211,
+      443,
+      397,
+      399,
+      664,
+      41
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "12218",
+    "response_ids": [
+      "16357",
+      "16356",
+      "16360",
+      "16361",
+      "16359",
+      "16358"
+    ],
+    "gold_total": 291,
+    "without_implicit_total": 291,
+    "all_chars": 2056,
+    "response_chars": [
+      171,
+      220,
+      238,
+      307,
+      724,
+      396
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      91,
+      0,
+      200,
+      0
+    ],
+    "gold_outside_units": 1
+  },
+  {
+    "source_id": "12305",
+    "response_ids": [
+      "16879",
+      "16878",
+      "16882",
+      "16883",
+      "16881",
+      "16880"
+    ],
+    "gold_total": 154,
+    "without_implicit_total": 154,
+    "all_chars": 5712,
+    "response_chars": [
+      616,
+      1030,
+      760,
+      923,
+      1646,
+      737
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      37,
+      117,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "12342",
+    "response_ids": [
+      "17101",
+      "17100",
+      "17104",
+      "17105",
+      "17103",
+      "17102"
+    ],
+    "gold_total": 284,
+    "without_implicit_total": 272,
+    "all_chars": 5023,
+    "response_chars": [
+      460,
+      541,
+      1018,
+      1290,
+      1173,
+      541
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      211,
+      52,
+      0,
+      21
+    ],
+    "gold_outside_units": 1
+  },
+  {
+    "source_id": "14435",
+    "response_ids": [
+      "12703",
+      "12702",
+      "12706",
+      "12707",
+      "12705",
+      "12704"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 5003,
+    "response_chars": [
+      579,
+      721,
+      1044,
+      902,
+      935,
+      822
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "14458",
+    "response_ids": [
+      "12841",
+      "12840",
+      "12844",
+      "12845",
+      "12843",
+      "12842"
+    ],
+    "gold_total": 70,
+    "without_implicit_total": 70,
+    "all_chars": 6635,
+    "response_chars": [
+      41,
+      1276,
+      1572,
+      1123,
+      1112,
+      1511
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      70
+    ],
+    "gold_outside_units": 1
+  },
+  {
+    "source_id": "14355",
+    "response_ids": [
+      "12229",
+      "12228",
+      "12232",
+      "12233",
+      "12231",
+      "12230"
+    ],
+    "gold_total": 114,
+    "without_implicit_total": 114,
+    "all_chars": 2988,
+    "response_chars": [
+      374,
+      577,
+      561,
+      546,
+      691,
+      239
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      114,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15107",
+    "response_ids": [
+      "13129",
+      "13128",
+      "13132",
+      "13133",
+      "13131",
+      "13130"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 4701,
+    "response_chars": [
+      593,
+      695,
+      1051,
+      776,
+      941,
+      645
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "14373",
+    "response_ids": [
+      "12331",
+      "12330",
+      "12334",
+      "12335",
+      "12333",
+      "12332"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 3650,
+    "response_chars": [
+      433,
+      420,
+      1188,
+      941,
+      627,
+      41
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15383",
+    "response_ids": [
+      "14773",
+      "14772",
+      "14776",
+      "14777",
+      "14775",
+      "14774"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 4422,
+    "response_chars": [
+      434,
+      666,
+      1225,
+      739,
+      911,
+      447
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15092",
+    "response_ids": [
+      "13039",
+      "13038",
+      "13042",
+      "13043",
+      "13041",
+      "13040"
+    ],
+    "gold_total": 131,
+    "without_implicit_total": 0,
+    "all_chars": 4416,
+    "response_chars": [
+      210,
+      558,
+      971,
+      1160,
+      1066,
+      451
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      131,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 1
+  },
+  {
+    "source_id": "14339",
+    "response_ids": [
+      "12133",
+      "12132",
+      "12136",
+      "12137",
+      "12135",
+      "12134"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 4169,
+    "response_chars": [
+      539,
+      540,
+      831,
+      563,
+      1267,
+      429
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15135",
+    "response_ids": [
+      "13291",
+      "13290",
+      "13294",
+      "13295",
+      "13293",
+      "13292"
+    ],
+    "gold_total": 35,
+    "without_implicit_total": 35,
+    "all_chars": 3485,
+    "response_chars": [
+      349,
+      633,
+      606,
+      660,
+      694,
+      543
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      35,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15210",
+    "response_ids": [
+      "13741",
+      "13740",
+      "13744",
+      "13745",
+      "13743",
+      "13742"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 2428,
+    "response_chars": [
+      310,
+      410,
+      468,
+      532,
+      496,
+      212
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15143",
+    "response_ids": [
+      "13339",
+      "13338",
+      "13342",
+      "13343",
+      "13341",
+      "13340"
+    ],
+    "gold_total": 313,
+    "without_implicit_total": 0,
+    "all_chars": 5148,
+    "response_chars": [
+      452,
+      700,
+      1266,
+      1084,
+      766,
+      880
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      116,
+      0,
+      0,
+      197
+    ],
+    "gold_outside_units": 2
+  },
+  {
+    "source_id": "15313",
+    "response_ids": [
+      "14353",
+      "14352",
+      "14356",
+      "14357",
+      "14355",
+      "14354"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 3586,
+    "response_chars": [
+      359,
+      355,
+      726,
+      586,
+      1132,
+      428
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15572",
+    "response_ids": [
+      "15901",
+      "15900",
+      "15904",
+      "15905",
+      "15903",
+      "15902"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 5708,
+    "response_chars": [
+      507,
+      756,
+      1615,
+      856,
+      1206,
+      768
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15108",
+    "response_ids": [
+      "13135",
+      "13134",
+      "13138",
+      "13139",
+      "13137",
+      "13136"
+    ],
+    "gold_total": 641,
+    "without_implicit_total": 641,
+    "all_chars": 5564,
+    "response_chars": [
+      91,
+      388,
+      1406,
+      993,
+      1738,
+      948
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      536,
+      105
+    ],
+    "gold_outside_units": 6
+  },
+  {
+    "source_id": "15308",
+    "response_ids": [
+      "14323",
+      "14322",
+      "14326",
+      "14327",
+      "14325",
+      "14324"
+    ],
+    "gold_total": 234,
+    "without_implicit_total": 234,
+    "all_chars": 4497,
+    "response_chars": [
+      475,
+      434,
+      1475,
+      641,
+      543,
+      929
+    ],
+    "gold_by_response": [
+      119,
+      0,
+      0,
+      0,
+      0,
+      115
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15552",
+    "response_ids": [
+      "15787",
+      "15786",
+      "15790",
+      "15791",
+      "15789",
+      "15788"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 3148,
+    "response_chars": [
+      286,
+      642,
+      614,
+      395,
+      583,
+      628
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15168",
+    "response_ids": [
+      "13489",
+      "13488",
+      "13492",
+      "13493",
+      "13491",
+      "13490"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 4322,
+    "response_chars": [
+      257,
+      714,
+      759,
+      801,
+      1269,
+      522
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "12367",
+    "response_ids": [
+      "17251",
+      "17250",
+      "17254",
+      "17255",
+      "17253",
+      "17252"
+    ],
+    "gold_total": 308,
+    "without_implicit_total": 308,
+    "all_chars": 3913,
+    "response_chars": [
+      432,
+      676,
+      623,
+      953,
+      907,
+      322
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      308,
+      0,
+      0
+    ],
+    "gold_outside_units": 1
+  },
+  {
+    "source_id": "14334",
+    "response_ids": [
+      "12103",
+      "12102",
+      "12106",
+      "12107",
+      "12105",
+      "12104"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 5396,
+    "response_chars": [
+      788,
+      745,
+      927,
+      872,
+      1181,
+      883
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15332",
+    "response_ids": [
+      "14467",
+      "14466",
+      "14470",
+      "14471",
+      "14469",
+      "14468"
+    ],
+    "gold_total": 137,
+    "without_implicit_total": 137,
+    "all_chars": 5868,
+    "response_chars": [
+      555,
+      852,
+      1136,
+      1710,
+      1087,
+      528
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      137,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15540",
+    "response_ids": [
+      "15715",
+      "15714",
+      "15718",
+      "15719",
+      "15717",
+      "15716"
+    ],
+    "gold_total": 20,
+    "without_implicit_total": 20,
+    "all_chars": 3561,
+    "response_chars": [
+      505,
+      513,
+      734,
+      659,
+      785,
+      365
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      20
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "14418",
+    "response_ids": [
+      "12601",
+      "12600",
+      "12604",
+      "12605",
+      "12603",
+      "12602"
+    ],
+    "gold_total": 80,
+    "without_implicit_total": 80,
+    "all_chars": 2667,
+    "response_chars": [
+      446,
+      414,
+      405,
+      568,
+      407,
+      427
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      80
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "12228",
+    "response_ids": [
+      "16417",
+      "16416",
+      "16420",
+      "16421",
+      "16419",
+      "16418"
+    ],
+    "gold_total": 4388,
+    "without_implicit_total": 4388,
+    "all_chars": 6077,
+    "response_chars": [
+      628,
+      492,
+      966,
+      1461,
+      1105,
+      1425
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      966,
+      1389,
+      1062,
+      971
+    ],
+    "gold_outside_units": 86
+  },
+  {
+    "source_id": "15501",
+    "response_ids": [
+      "15481",
+      "15480",
+      "15484",
+      "15485",
+      "15483",
+      "15482"
+    ],
+    "gold_total": 228,
+    "without_implicit_total": 228,
+    "all_chars": 3686,
+    "response_chars": [
+      394,
+      340,
+      768,
+      835,
+      752,
+      597
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      228,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "12358",
+    "response_ids": [
+      "17197",
+      "17196",
+      "17200",
+      "17201",
+      "17199",
+      "17198"
+    ],
+    "gold_total": 240,
+    "without_implicit_total": 240,
+    "all_chars": 2197,
+    "response_chars": [
+      173,
+      155,
+      411,
+      445,
+      791,
+      222
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      240,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15239",
+    "response_ids": [
+      "13915",
+      "13914",
+      "13918",
+      "13919",
+      "13917",
+      "13916"
+    ],
+    "gold_total": 309,
+    "without_implicit_total": 176,
+    "all_chars": 2311,
+    "response_chars": [
+      128,
+      524,
+      355,
+      507,
+      556,
+      241
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      133,
+      176,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15320",
+    "response_ids": [
+      "14395",
+      "14394",
+      "14398",
+      "14399",
+      "14397",
+      "14396"
+    ],
+    "gold_total": 175,
+    "without_implicit_total": 175,
+    "all_chars": 2551,
+    "response_chars": [
+      196,
+      475,
+      499,
+      460,
+      598,
+      323
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      34,
+      141
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15543",
+    "response_ids": [
+      "15733",
+      "15732",
+      "15736",
+      "15737",
+      "15735",
+      "15734"
+    ],
+    "gold_total": 90,
+    "without_implicit_total": 90,
+    "all_chars": 1897,
+    "response_chars": [
+      152,
+      246,
+      628,
+      151,
+      361,
+      359
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      90,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "14410",
+    "response_ids": [
+      "12553",
+      "12552",
+      "12556",
+      "12557",
+      "12555",
+      "12554"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 4176,
+    "response_chars": [
+      366,
+      541,
+      693,
+      801,
+      1246,
+      529
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "14445",
+    "response_ids": [
+      "12763",
+      "12762",
+      "12766",
+      "12767",
+      "12765",
+      "12764"
+    ],
+    "gold_total": 35,
+    "without_implicit_total": 35,
+    "all_chars": 4820,
+    "response_chars": [
+      522,
+      659,
+      969,
+      948,
+      1198,
+      524
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      35,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15525",
+    "response_ids": [
+      "15625",
+      "15624",
+      "15628",
+      "15629",
+      "15627",
+      "15626"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 3651,
+    "response_chars": [
+      257,
+      391,
+      1083,
+      673,
+      746,
+      501
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15513",
+    "response_ids": [
+      "15553",
+      "15552",
+      "15556",
+      "15557",
+      "15555",
+      "15554"
+    ],
+    "gold_total": 881,
+    "without_implicit_total": 702,
+    "all_chars": 5933,
+    "response_chars": [
+      578,
+      564,
+      1694,
+      1418,
+      1279,
+      400
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      245,
+      372,
+      264,
+      0
+    ],
+    "gold_outside_units": 6
+  },
+  {
+    "source_id": "15315",
+    "response_ids": [
+      "14365",
+      "14364",
+      "14368",
+      "14369",
+      "14367",
+      "14366"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 3340,
+    "response_chars": [
+      550,
+      646,
+      841,
+      670,
+      592,
+      41
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15550",
+    "response_ids": [
+      "15775",
+      "15774",
+      "15778",
+      "15779",
+      "15777",
+      "15776"
+    ],
+    "gold_total": 289,
+    "without_implicit_total": 289,
+    "all_chars": 3059,
+    "response_chars": [
+      236,
+      410,
+      597,
+      492,
+      1036,
+      288
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      289,
+      0
+    ],
+    "gold_outside_units": 13
+  },
+  {
+    "source_id": "15390",
+    "response_ids": [
+      "14815",
+      "14814",
+      "14818",
+      "14819",
+      "14817",
+      "14816"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 3154,
+    "response_chars": [
+      278,
+      512,
+      573,
+      661,
+      776,
+      354
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15395",
+    "response_ids": [
+      "14845",
+      "14844",
+      "14848",
+      "14849",
+      "14847",
+      "14846"
+    ],
+    "gold_total": 220,
+    "without_implicit_total": 220,
+    "all_chars": 4971,
+    "response_chars": [
+      347,
+      585,
+      1136,
+      744,
+      1301,
+      858
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      220
+    ],
+    "gold_outside_units": 1
+  },
+  {
+    "source_id": "12414",
+    "response_ids": [
+      "17515",
+      "17514",
+      "17518",
+      "17519",
+      "17517",
+      "17516"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 4114,
+    "response_chars": [
+      496,
+      633,
+      670,
+      755,
+      895,
+      665
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "12307",
+    "response_ids": [
+      "16891",
+      "16890",
+      "16894",
+      "16895",
+      "16893",
+      "16892"
+    ],
+    "gold_total": 203,
+    "without_implicit_total": 203,
+    "all_chars": 3438,
+    "response_chars": [
+      296,
+      631,
+      933,
+      646,
+      417,
+      515
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      203,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "14390",
+    "response_ids": [
+      "12433",
+      "12432",
+      "12436",
+      "12437",
+      "12435",
+      "12434"
+    ],
+    "gold_total": 31,
+    "without_implicit_total": 31,
+    "all_chars": 4806,
+    "response_chars": [
+      693,
+      801,
+      907,
+      885,
+      954,
+      566
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      31,
+      0
+    ],
+    "gold_outside_units": 1
+  },
+  {
+    "source_id": "14394",
+    "response_ids": [
+      "12457",
+      "12456",
+      "12460",
+      "12461",
+      "12459",
+      "12458"
+    ],
+    "gold_total": 741,
+    "without_implicit_total": 741,
+    "all_chars": 4491,
+    "response_chars": [
+      447,
+      409,
+      1533,
+      654,
+      1000,
+      448
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      568,
+      75,
+      64,
+      34
+    ],
+    "gold_outside_units": 4
+  },
+  {
+    "source_id": "12364",
+    "response_ids": [
+      "17233",
+      "17232",
+      "17236",
+      "17237",
+      "17235",
+      "17234"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 5707,
+    "response_chars": [
+      641,
+      708,
+      1004,
+      772,
+      1919,
+      663
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15269",
+    "response_ids": [
+      "14095",
+      "14094",
+      "14098",
+      "14099",
+      "14097",
+      "14096"
+    ],
+    "gold_total": 80,
+    "without_implicit_total": 59,
+    "all_chars": 4933,
+    "response_chars": [
+      857,
+      864,
+      1093,
+      488,
+      986,
+      645
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      21,
+      0,
+      59,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15147",
+    "response_ids": [
+      "13363",
+      "13362",
+      "13366",
+      "13367",
+      "13365",
+      "13364"
+    ],
+    "gold_total": 193,
+    "without_implicit_total": 56,
+    "all_chars": 5086,
+    "response_chars": [
+      795,
+      877,
+      1188,
+      873,
+      724,
+      629
+    ],
+    "gold_by_response": [
+      66,
+      0,
+      56,
+      71,
+      0,
+      0
+    ],
+    "gold_outside_units": 2
+  },
+  {
+    "source_id": "15301",
+    "response_ids": [
+      "14287",
+      "14286",
+      "14290",
+      "14291",
+      "14289",
+      "14288"
+    ],
+    "gold_total": 17,
+    "without_implicit_total": 17,
+    "all_chars": 4950,
+    "response_chars": [
+      352,
+      529,
+      1202,
+      839,
+      1299,
+      729
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      17,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15338",
+    "response_ids": [
+      "14503",
+      "14502",
+      "14506",
+      "14507",
+      "14505",
+      "14504"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 3920,
+    "response_chars": [
+      482,
+      592,
+      703,
+      833,
+      884,
+      426
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "14433",
+    "response_ids": [
+      "12691",
+      "12690",
+      "12694",
+      "12695",
+      "12693",
+      "12692"
+    ],
+    "gold_total": 710,
+    "without_implicit_total": 710,
+    "all_chars": 5280,
+    "response_chars": [
+      582,
+      813,
+      1059,
+      1124,
+      1092,
+      610
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      134,
+      419,
+      52,
+      105
+    ],
+    "gold_outside_units": 5
+  },
+  {
+    "source_id": "14357",
+    "response_ids": [
+      "12241",
+      "12240",
+      "12244",
+      "12245",
+      "12243",
+      "12242"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 4298,
+    "response_chars": [
+      568,
+      636,
+      958,
+      583,
+      1135,
+      418
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "12287",
+    "response_ids": [
+      "16771",
+      "16770",
+      "16774",
+      "16775",
+      "16773",
+      "16772"
+    ],
+    "gold_total": 104,
+    "without_implicit_total": 104,
+    "all_chars": 5296,
+    "response_chars": [
+      919,
+      560,
+      1147,
+      603,
+      1100,
+      967
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      104,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15422",
+    "response_ids": [
+      "15007",
+      "15006",
+      "15010",
+      "15011",
+      "15009",
+      "15008"
+    ],
+    "gold_total": 367,
+    "without_implicit_total": 367,
+    "all_chars": 4455,
+    "response_chars": [
+      570,
+      713,
+      716,
+      622,
+      1042,
+      792
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      147,
+      137,
+      0,
+      83
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15160",
+    "response_ids": [
+      "13441",
+      "13440",
+      "13444",
+      "13445",
+      "13443",
+      "13442"
+    ],
+    "gold_total": 93,
+    "without_implicit_total": 93,
+    "all_chars": 4157,
+    "response_chars": [
+      584,
+      664,
+      934,
+      599,
+      985,
+      391
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      93
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15450",
+    "response_ids": [
+      "15175",
+      "15174",
+      "15178",
+      "15179",
+      "15177",
+      "15176"
+    ],
+    "gold_total": 92,
+    "without_implicit_total": 92,
+    "all_chars": 3134,
+    "response_chars": [
+      307,
+      563,
+      539,
+      787,
+      897,
+      41
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      92,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 1
+  },
+  {
+    "source_id": "15378",
+    "response_ids": [
+      "14743",
+      "14742",
+      "14746",
+      "14747",
+      "14745",
+      "14744"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 3147,
+    "response_chars": [
+      188,
+      509,
+      321,
+      707,
+      1051,
+      371
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "14300",
+    "response_ids": [
+      "11905",
+      "11904",
+      "11908",
+      "11909",
+      "11907",
+      "11906"
+    ],
+    "gold_total": 75,
+    "without_implicit_total": 75,
+    "all_chars": 3949,
+    "response_chars": [
+      563,
+      710,
+      730,
+      790,
+      1115,
+      41
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      75,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "12372",
+    "response_ids": [
+      "17281",
+      "17280",
+      "17284",
+      "17285",
+      "17283",
+      "17282"
+    ],
+    "gold_total": 13,
+    "without_implicit_total": 13,
+    "all_chars": 2741,
+    "response_chars": [
+      412,
+      362,
+      455,
+      345,
+      474,
+      693
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      13,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "12391",
+    "response_ids": [
+      "17395",
+      "17394",
+      "17398",
+      "17399",
+      "17397",
+      "17396"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 2021,
+    "response_chars": [
+      121,
+      514,
+      337,
+      352,
+      280,
+      417
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15180",
+    "response_ids": [
+      "13561",
+      "13560",
+      "13564",
+      "13565",
+      "13563",
+      "13562"
+    ],
+    "gold_total": 305,
+    "without_implicit_total": 0,
+    "all_chars": 4285,
+    "response_chars": [
+      511,
+      567,
+      794,
+      740,
+      1094,
+      579
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      305,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 1
+  },
+  {
+    "source_id": "15478",
+    "response_ids": [
+      "15343",
+      "15342",
+      "15346",
+      "15347",
+      "15345",
+      "15344"
+    ],
+    "gold_total": 177,
+    "without_implicit_total": 177,
+    "all_chars": 3451,
+    "response_chars": [
+      680,
+      456,
+      450,
+      340,
+      1192,
+      333
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      177,
+      0
+    ],
+    "gold_outside_units": 3
+  },
+  {
+    "source_id": "12314",
+    "response_ids": [
+      "16933",
+      "16932",
+      "16936",
+      "16937",
+      "16935",
+      "16934"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 4249,
+    "response_chars": [
+      494,
+      576,
+      839,
+      949,
+      803,
+      588
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "12252",
+    "response_ids": [
+      "16561",
+      "16560",
+      "16564",
+      "16565",
+      "16563",
+      "16562"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 4715,
+    "response_chars": [
+      552,
+      680,
+      886,
+      747,
+      1189,
+      661
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15103",
+    "response_ids": [
+      "13105",
+      "13104",
+      "13108",
+      "13109",
+      "13107",
+      "13106"
+    ],
+    "gold_total": 580,
+    "without_implicit_total": 433,
+    "all_chars": 7812,
+    "response_chars": [
+      1141,
+      745,
+      1558,
+      1438,
+      1920,
+      1010
+    ],
+    "gold_by_response": [
+      393,
+      0,
+      147,
+      0,
+      40,
+      0
+    ],
+    "gold_outside_units": 8
+  },
+  {
+    "source_id": "15388",
+    "response_ids": [
+      "14803",
+      "14802",
+      "14806",
+      "14807",
+      "14805",
+      "14804"
+    ],
+    "gold_total": 160,
+    "without_implicit_total": 160,
+    "all_chars": 1643,
+    "response_chars": [
+      118,
+      347,
+      382,
+      188,
+      567,
+      41
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      160,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "14323",
+    "response_ids": [
+      "12043",
+      "12042",
+      "12046",
+      "12047",
+      "12045",
+      "12044"
+    ],
+    "gold_total": 784,
+    "without_implicit_total": 784,
+    "all_chars": 3283,
+    "response_chars": [
+      41,
+      501,
+      669,
+      401,
+      891,
+      780
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      72,
+      0,
+      290,
+      422
+    ],
+    "gold_outside_units": 11
+  },
+  {
+    "source_id": "14366",
+    "response_ids": [
+      "12295",
+      "12294",
+      "12298",
+      "12299",
+      "12297",
+      "12296"
+    ],
+    "gold_total": 220,
+    "without_implicit_total": 220,
+    "all_chars": 2170,
+    "response_chars": [
+      155,
+      267,
+      314,
+      400,
+      738,
+      296
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      220,
+      0
+    ],
+    "gold_outside_units": 4
+  },
+  {
+    "source_id": "15529",
+    "response_ids": [
+      "15649",
+      "15648",
+      "15652",
+      "15653",
+      "15651",
+      "15650"
+    ],
+    "gold_total": 161,
+    "without_implicit_total": 161,
+    "all_chars": 3984,
+    "response_chars": [
+      649,
+      542,
+      537,
+      886,
+      849,
+      521
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      161,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15497",
+    "response_ids": [
+      "15457",
+      "15456",
+      "15460",
+      "15461",
+      "15459",
+      "15458"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 3277,
+    "response_chars": [
+      384,
+      350,
+      540,
+      716,
+      720,
+      567
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "14391",
+    "response_ids": [
+      "12439",
+      "12438",
+      "12442",
+      "12443",
+      "12441",
+      "12440"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 4479,
+    "response_chars": [
+      498,
+      660,
+      919,
+      872,
+      993,
+      537
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15379",
+    "response_ids": [
+      "14749",
+      "14748",
+      "14752",
+      "14753",
+      "14751",
+      "14750"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 3942,
+    "response_chars": [
+      271,
+      478,
+      890,
+      753,
+      1088,
+      462
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15533",
+    "response_ids": [
+      "15673",
+      "15672",
+      "15676",
+      "15677",
+      "15675",
+      "15674"
+    ],
+    "gold_total": 413,
+    "without_implicit_total": 0,
+    "all_chars": 3336,
+    "response_chars": [
+      362,
+      494,
+      721,
+      638,
+      933,
+      188
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      198,
+      215,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15158",
+    "response_ids": [
+      "13429",
+      "13428",
+      "13432",
+      "13433",
+      "13431",
+      "13430"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 5341,
+    "response_chars": [
+      826,
+      894,
+      653,
+      1185,
+      1036,
+      747
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "14392",
+    "response_ids": [
+      "12445",
+      "12444",
+      "12448",
+      "12449",
+      "12447",
+      "12446"
+    ],
+    "gold_total": 430,
+    "without_implicit_total": 430,
+    "all_chars": 5234,
+    "response_chars": [
+      628,
+      751,
+      1083,
+      1306,
+      845,
+      621
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      430,
+      0,
+      0
+    ],
+    "gold_outside_units": 1
+  },
+  {
+    "source_id": "15381",
+    "response_ids": [
+      "14761",
+      "14760",
+      "14764",
+      "14765",
+      "14763",
+      "14762"
+    ],
+    "gold_total": 599,
+    "without_implicit_total": 599,
+    "all_chars": 3331,
+    "response_chars": [
+      165,
+      531,
+      1082,
+      555,
+      450,
+      548
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      374,
+      77,
+      148,
+      0
+    ],
+    "gold_outside_units": 3
+  },
+  {
+    "source_id": "15369",
+    "response_ids": [
+      "14689",
+      "14688",
+      "14692",
+      "14693",
+      "14691",
+      "14690"
+    ],
+    "gold_total": 488,
+    "without_implicit_total": 488,
+    "all_chars": 5177,
+    "response_chars": [
+      387,
+      711,
+      1017,
+      845,
+      1260,
+      957
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      230,
+      0,
+      0,
+      258
+    ],
+    "gold_outside_units": 5
+  },
+  {
+    "source_id": "15397",
+    "response_ids": [
+      "14857",
+      "14856",
+      "14860",
+      "14861",
+      "14859",
+      "14858"
+    ],
+    "gold_total": 623,
+    "without_implicit_total": 623,
+    "all_chars": 3373,
+    "response_chars": [
+      182,
+      368,
+      1159,
+      580,
+      803,
+      281
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      449,
+      0,
+      174,
+      0
+    ],
+    "gold_outside_units": 2
+  },
+  {
+    "source_id": "14470",
+    "response_ids": [
+      "12913",
+      "12912",
+      "12916",
+      "12917",
+      "12915",
+      "12914"
+    ],
+    "gold_total": 67,
+    "without_implicit_total": 67,
+    "all_chars": 2038,
+    "response_chars": [
+      128,
+      362,
+      182,
+      324,
+      485,
+      557
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      67,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "12243",
+    "response_ids": [
+      "16507",
+      "16506",
+      "16510",
+      "16511",
+      "16509",
+      "16508"
+    ],
+    "gold_total": 2103,
+    "without_implicit_total": 2058,
+    "all_chars": 4790,
+    "response_chars": [
+      430,
+      412,
+      992,
+      1671,
+      1244,
+      41
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      168,
+      1338,
+      597,
+      0
+    ],
+    "gold_outside_units": 21
+  },
+  {
+    "source_id": "15317",
+    "response_ids": [
+      "14377",
+      "14376",
+      "14380",
+      "14381",
+      "14379",
+      "14378"
+    ],
+    "gold_total": 164,
+    "without_implicit_total": 164,
+    "all_chars": 5438,
+    "response_chars": [
+      640,
+      870,
+      764,
+      984,
+      1203,
+      977
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      28,
+      0,
+      136
+    ],
+    "gold_outside_units": 1
+  },
+  {
+    "source_id": "12422",
+    "response_ids": [
+      "17563",
+      "17562",
+      "17566",
+      "17567",
+      "17565",
+      "17564"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 2563,
+    "response_chars": [
+      41,
+      642,
+      291,
+      220,
+      468,
+      901
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "12455",
+    "response_ids": [
+      "17755",
+      "17754",
+      "17758",
+      "17759",
+      "17757",
+      "17756"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 3421,
+    "response_chars": [
+      231,
+      513,
+      1147,
+      352,
+      790,
+      388
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15420",
+    "response_ids": [
+      "14995",
+      "14994",
+      "14998",
+      "14999",
+      "14997",
+      "14996"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 2961,
+    "response_chars": [
+      264,
+      432,
+      901,
+      188,
+      656,
+      520
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "12273",
+    "response_ids": [
+      "16687",
+      "16686",
+      "16690",
+      "16691",
+      "16689",
+      "16688"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 2705,
+    "response_chars": [
+      302,
+      315,
+      614,
+      442,
+      670,
+      362
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "14404",
+    "response_ids": [
+      "12517",
+      "12516",
+      "12520",
+      "12521",
+      "12519",
+      "12518"
+    ],
+    "gold_total": 888,
+    "without_implicit_total": 0,
+    "all_chars": 5232,
+    "response_chars": [
+      734,
+      631,
+      543,
+      1042,
+      1747,
+      535
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      476,
+      0,
+      412
+    ],
+    "gold_outside_units": 4
+  },
+  {
+    "source_id": "14421",
+    "response_ids": [
+      "12619",
+      "12618",
+      "12622",
+      "12623",
+      "12621",
+      "12620"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 3422,
+    "response_chars": [
+      370,
+      763,
+      725,
+      122,
+      742,
+      700
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "14319",
+    "response_ids": [
+      "12019",
+      "12018",
+      "12022",
+      "12023",
+      "12021",
+      "12020"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 3750,
+    "response_chars": [
+      652,
+      672,
+      530,
+      596,
+      847,
+      453
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15539",
+    "response_ids": [
+      "15709",
+      "15708",
+      "15712",
+      "15713",
+      "15711",
+      "15710"
+    ],
+    "gold_total": 161,
+    "without_implicit_total": 113,
+    "all_chars": 3161,
+    "response_chars": [
+      217,
+      462,
+      804,
+      578,
+      418,
+      682
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      113,
+      48,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15112",
+    "response_ids": [
+      "13159",
+      "13158",
+      "13162",
+      "13163",
+      "13161",
+      "13160"
+    ],
+    "gold_total": 889,
+    "without_implicit_total": 513,
+    "all_chars": 5663,
+    "response_chars": [
+      802,
+      609,
+      988,
+      1071,
+      1463,
+      730
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      202,
+      216,
+      408,
+      63
+    ],
+    "gold_outside_units": 1
+  },
+  {
+    "source_id": "12423",
+    "response_ids": [
+      "17569",
+      "17568",
+      "17572",
+      "17573",
+      "17571",
+      "17570"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 4019,
+    "response_chars": [
+      263,
+      608,
+      777,
+      699,
+      1033,
+      639
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "12234",
+    "response_ids": [
+      "16453",
+      "16452",
+      "16456",
+      "16457",
+      "16455",
+      "16454"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 1410,
+    "response_chars": [
+      41,
+      41,
+      280,
+      120,
+      887,
+      41
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15546",
+    "response_ids": [
+      "15751",
+      "15750",
+      "15754",
+      "15755",
+      "15753",
+      "15752"
+    ],
+    "gold_total": 191,
+    "without_implicit_total": 191,
+    "all_chars": 3081,
+    "response_chars": [
+      314,
+      504,
+      664,
+      565,
+      993,
+      41
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      80,
+      111,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15262",
+    "response_ids": [
+      "14053",
+      "14052",
+      "14056",
+      "14057",
+      "14055",
+      "14054"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 5186,
+    "response_chars": [
+      451,
+      783,
+      1089,
+      763,
+      1563,
+      537
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15300",
+    "response_ids": [
+      "14281",
+      "14280",
+      "14284",
+      "14285",
+      "14283",
+      "14282"
+    ],
+    "gold_total": 266,
+    "without_implicit_total": 266,
+    "all_chars": 3110,
+    "response_chars": [
+      213,
+      371,
+      385,
+      681,
+      1419,
+      41
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      75,
+      0,
+      191,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "14396",
+    "response_ids": [
+      "12469",
+      "12468",
+      "12472",
+      "12473",
+      "12471",
+      "12470"
+    ],
+    "gold_total": 119,
+    "without_implicit_total": 119,
+    "all_chars": 6188,
+    "response_chars": [
+      664,
+      662,
+      1444,
+      1091,
+      1879,
+      448
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      119,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "12334",
+    "response_ids": [
+      "17053",
+      "17052",
+      "17056",
+      "17057",
+      "17055",
+      "17054"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 4181,
+    "response_chars": [
+      537,
+      796,
+      568,
+      673,
+      1079,
+      528
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "12182",
+    "response_ids": [
+      "16147",
+      "16146",
+      "16150",
+      "16151",
+      "16149",
+      "16148"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 2564,
+    "response_chars": [
+      134,
+      381,
+      585,
+      379,
+      520,
+      565
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15149",
+    "response_ids": [
+      "13375",
+      "13374",
+      "13378",
+      "13379",
+      "13377",
+      "13376"
+    ],
+    "gold_total": 78,
+    "without_implicit_total": 78,
+    "all_chars": 3442,
+    "response_chars": [
+      336,
+      555,
+      467,
+      681,
+      748,
+      655
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      78
+    ],
+    "gold_outside_units": 1
+  },
+  {
+    "source_id": "15120",
+    "response_ids": [
+      "13207",
+      "13206",
+      "13210",
+      "13211",
+      "13209",
+      "13208"
+    ],
+    "gold_total": 103,
+    "without_implicit_total": 103,
+    "all_chars": 2332,
+    "response_chars": [
+      152,
+      238,
+      549,
+      675,
+      425,
+      293
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      103,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15175",
+    "response_ids": [
+      "13531",
+      "13530",
+      "13534",
+      "13535",
+      "13533",
+      "13532"
+    ],
+    "gold_total": 184,
+    "without_implicit_total": 184,
+    "all_chars": 3697,
+    "response_chars": [
+      233,
+      612,
+      845,
+      481,
+      829,
+      697
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      184
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "14468",
+    "response_ids": [
+      "12901",
+      "12900",
+      "12904",
+      "12905",
+      "12903",
+      "12902"
+    ],
+    "gold_total": 541,
+    "without_implicit_total": 541,
+    "all_chars": 4108,
+    "response_chars": [
+      342,
+      479,
+      648,
+      292,
+      1709,
+      638
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      339,
+      202
+    ],
+    "gold_outside_units": 8
+  },
+  {
+    "source_id": "12344",
+    "response_ids": [
+      "17113",
+      "17112",
+      "17116",
+      "17117",
+      "17115",
+      "17114"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 2344,
+    "response_chars": [
+      41,
+      486,
+      424,
+      605,
+      747,
+      41
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "12264",
+    "response_ids": [
+      "16633",
+      "16632",
+      "16636",
+      "16637",
+      "16635",
+      "16634"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 4868,
+    "response_chars": [
+      398,
+      647,
+      1173,
+      749,
+      1183,
+      718
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15124",
+    "response_ids": [
+      "13231",
+      "13230",
+      "13234",
+      "13235",
+      "13233",
+      "13232"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 5861,
+    "response_chars": [
+      465,
+      1112,
+      987,
+      893,
+      1654,
+      750
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15551",
+    "response_ids": [
+      "15781",
+      "15780",
+      "15784",
+      "15785",
+      "15783",
+      "15782"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 1926,
+    "response_chars": [
+      199,
+      574,
+      313,
+      131,
+      408,
+      301
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15442",
+    "response_ids": [
+      "15127",
+      "15126",
+      "15130",
+      "15131",
+      "15129",
+      "15128"
+    ],
+    "gold_total": 259,
+    "without_implicit_total": 0,
+    "all_chars": 4760,
+    "response_chars": [
+      469,
+      761,
+      918,
+      863,
+      1126,
+      623
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      259,
+      0
+    ],
+    "gold_outside_units": 2
+  },
+  {
+    "source_id": "15455",
+    "response_ids": [
+      "15205",
+      "15204",
+      "15208",
+      "15209",
+      "15207",
+      "15206"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 4763,
+    "response_chars": [
+      904,
+      718,
+      649,
+      1059,
+      1392,
+      41
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "12309",
+    "response_ids": [
+      "16903",
+      "16902",
+      "16906",
+      "16907",
+      "16905",
+      "16904"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 3050,
+    "response_chars": [
+      111,
+      337,
+      604,
+      842,
+      685,
+      471
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15097",
+    "response_ids": [
+      "13069",
+      "13068",
+      "13072",
+      "13073",
+      "13071",
+      "13070"
+    ],
+    "gold_total": 149,
+    "without_implicit_total": 149,
+    "all_chars": 4068,
+    "response_chars": [
+      325,
+      584,
+      447,
+      767,
+      1201,
+      744
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      149
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "12183",
+    "response_ids": [
+      "16153",
+      "16152",
+      "16156",
+      "16157",
+      "16155",
+      "16154"
+    ],
+    "gold_total": 242,
+    "without_implicit_total": 242,
+    "all_chars": 1980,
+    "response_chars": [
+      142,
+      142,
+      71,
+      544,
+      562,
+      519
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      242,
+      0
+    ],
+    "gold_outside_units": 1
+  },
+  {
+    "source_id": "14327",
+    "response_ids": [
+      "12067",
+      "12066",
+      "12070",
+      "12071",
+      "12069",
+      "12068"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 3800,
+    "response_chars": [
+      460,
+      606,
+      530,
+      612,
+      808,
+      784
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "14353",
+    "response_ids": [
+      "12217",
+      "12216",
+      "12220",
+      "12221",
+      "12219",
+      "12218"
+    ],
+    "gold_total": 60,
+    "without_implicit_total": 60,
+    "all_chars": 3646,
+    "response_chars": [
+      41,
+      515,
+      650,
+      755,
+      1200,
+      485
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      60,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15373",
+    "response_ids": [
+      "14713",
+      "14712",
+      "14716",
+      "14717",
+      "14715",
+      "14714"
+    ],
+    "gold_total": 560,
+    "without_implicit_total": 560,
+    "all_chars": 3784,
+    "response_chars": [
+      530,
+      568,
+      517,
+      711,
+      1160,
+      298
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      169,
+      391,
+      0
+    ],
+    "gold_outside_units": 24
+  },
+  {
+    "source_id": "15130",
+    "response_ids": [
+      "13261",
+      "13260",
+      "13264",
+      "13265",
+      "13263",
+      "13262"
+    ],
+    "gold_total": 295,
+    "without_implicit_total": 295,
+    "all_chars": 3409,
+    "response_chars": [
+      294,
+      541,
+      551,
+      514,
+      788,
+      721
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      96,
+      88,
+      111
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "12335",
+    "response_ids": [
+      "17059",
+      "17058",
+      "17062",
+      "17063",
+      "17061",
+      "17060"
+    ],
+    "gold_total": 209,
+    "without_implicit_total": 0,
+    "all_chars": 3253,
+    "response_chars": [
+      249,
+      476,
+      602,
+      655,
+      690,
+      581
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      209
+    ],
+    "gold_outside_units": 1
+  },
+  {
+    "source_id": "15535",
+    "response_ids": [
+      "15685",
+      "15684",
+      "15688",
+      "15689",
+      "15687",
+      "15686"
+    ],
+    "gold_total": 63,
+    "without_implicit_total": 63,
+    "all_chars": 3802,
+    "response_chars": [
+      315,
+      387,
+      1155,
+      689,
+      808,
+      448
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      45,
+      0,
+      18,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "12269",
+    "response_ids": [
+      "16663",
+      "16662",
+      "16666",
+      "16667",
+      "16665",
+      "16664"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 3451,
+    "response_chars": [
+      227,
+      578,
+      455,
+      909,
+      673,
+      609
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "14347",
+    "response_ids": [
+      "12181",
+      "12180",
+      "12184",
+      "12185",
+      "12183",
+      "12182"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 5479,
+    "response_chars": [
+      596,
+      820,
+      850,
+      1519,
+      866,
+      828
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15243",
+    "response_ids": [
+      "13939",
+      "13938",
+      "13942",
+      "13943",
+      "13941",
+      "13940"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 2705,
+    "response_chars": [
+      363,
+      371,
+      273,
+      564,
+      689,
+      445
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15302",
+    "response_ids": [
+      "14293",
+      "14292",
+      "14296",
+      "14297",
+      "14295",
+      "14294"
+    ],
+    "gold_total": 361,
+    "without_implicit_total": 0,
+    "all_chars": 3705,
+    "response_chars": [
+      429,
+      638,
+      645,
+      648,
+      913,
+      432
+    ],
+    "gold_by_response": [
+      77,
+      0,
+      0,
+      193,
+      91,
+      0
+    ],
+    "gold_outside_units": 1
+  },
+  {
+    "source_id": "15577",
+    "response_ids": [
+      "15931",
+      "15930",
+      "15934",
+      "15935",
+      "15933",
+      "15932"
+    ],
+    "gold_total": 0,
+    "without_implicit_total": 0,
+    "all_chars": 3600,
+    "response_chars": [
+      41,
+      679,
+      720,
+      533,
+      1586,
+      41
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15498",
+    "response_ids": [
+      "15463",
+      "15462",
+      "15466",
+      "15467",
+      "15465",
+      "15464"
+    ],
+    "gold_total": 446,
+    "without_implicit_total": 320,
+    "all_chars": 3348,
+    "response_chars": [
+      199,
+      451,
+      672,
+      500,
+      982,
+      544
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      109,
+      0,
+      337,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "12291",
+    "response_ids": [
+      "16795",
+      "16794",
+      "16798",
+      "16799",
+      "16797",
+      "16796"
+    ],
+    "gold_total": 467,
+    "without_implicit_total": 230,
+    "all_chars": 3681,
+    "response_chars": [
+      314,
+      402,
+      1036,
+      636,
+      1019,
+      274
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      403,
+      0,
+      64,
+      0
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "15542",
+    "response_ids": [
+      "15727",
+      "15726",
+      "15730",
+      "15731",
+      "15729",
+      "15728"
+    ],
+    "gold_total": 111,
+    "without_implicit_total": 111,
+    "all_chars": 5136,
+    "response_chars": [
+      544,
+      578,
+      938,
+      806,
+      1301,
+      969
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      111
+    ],
+    "gold_outside_units": 0
+  },
+  {
+    "source_id": "12236",
+    "response_ids": [
+      "16465",
+      "16464",
+      "16468",
+      "16469",
+      "16467",
+      "16466"
+    ],
+    "gold_total": 96,
+    "without_implicit_total": 96,
+    "all_chars": 3710,
+    "response_chars": [
+      107,
+      511,
+      1076,
+      358,
+      988,
+      670
+    ],
+    "gold_by_response": [
+      0,
+      0,
+      0,
+      56,
+      40,
+      0
+    ],
+    "gold_outside_units": 0
+  }
+]

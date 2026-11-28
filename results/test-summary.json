@@ -1,0 +1,1596 @@
+{
+  "schema": "evidence-loom/test-summary-v1",
+  "strongest_control": "evidence",
+  "chosen_lambda": {
+    "evidence": "0.001",
+    "extension": "0.001",
+    "variation": "0.001"
+  },
+  "test_sources": 150,
+  "test_units": 7048,
+  "policies": {
+    "char_distance": {
+      "review_units": 1473,
+      "all_units": 7048,
+      "positive_review_units": 110,
+      "all_positive_units": 470,
+      "gold_captured": 2900,
+      "gold_total": 31335,
+      "without_implicit_captured": 2239,
+      "without_implicit_total": 25963,
+      "review_chars": 29936,
+      "all_chars": 584679,
+      "char_recall": 0.09254826870911122,
+      "unit_precision": 0.0746775288526816,
+      "unit_recall": 0.23404255319148937,
+      "without_implicit_recall": 0.08623810807687864,
+      "review_char_fraction": 0.051200744340056684,
+      "clean_review_units": 1363
+    },
+    "context_novelty": {
+      "review_units": 1473,
+      "all_units": 7048,
+      "positive_review_units": 167,
+      "all_positive_units": 470,
+      "gold_captured": 10490,
+      "gold_total": 31335,
+      "without_implicit_captured": 8078,
+      "without_implicit_total": 25963,
+      "review_chars": 81774,
+      "all_chars": 584679,
+      "char_recall": 0.3347694271581299,
+      "unit_precision": 0.11337406653088934,
+      "unit_recall": 0.3553191489361702,
+      "without_implicit_recall": 0.31113507684011865,
+      "review_char_fraction": 0.1398613598230824,
+      "clean_review_units": 1306
+    },
+    "hash": {
+      "review_units": 1473,
+      "all_units": 7048,
+      "positive_review_units": 95,
+      "all_positive_units": 470,
+      "gold_captured": 7035,
+      "gold_total": 31335,
+      "without_implicit_captured": 5860,
+      "without_implicit_total": 25963,
+      "review_chars": 122759,
+      "all_chars": 584679,
+      "char_recall": 0.22450933460986117,
+      "unit_precision": 0.06449422946367957,
+      "unit_recall": 0.20212765957446807,
+      "without_implicit_recall": 0.22570581211724378,
+      "review_char_fraction": 0.20995965307459308,
+      "clean_review_units": 1378
+    },
+    "late": {
+      "review_units": 1473,
+      "all_units": 7048,
+      "positive_review_units": 147,
+      "all_positive_units": 470,
+      "gold_captured": 11298,
+      "gold_total": 31335,
+      "without_implicit_captured": 9166,
+      "without_implicit_total": 25963,
+      "review_chars": 142653,
+      "all_chars": 584679,
+      "char_recall": 0.3605552896122547,
+      "unit_precision": 0.09979633401221996,
+      "unit_recall": 0.3127659574468085,
+      "without_implicit_recall": 0.3530408658475523,
+      "review_char_fraction": 0.2439851610883921,
+      "clean_review_units": 1326
+    },
+    "long": {
+      "review_units": 1473,
+      "all_units": 7048,
+      "positive_review_units": 111,
+      "all_positive_units": 470,
+      "gold_captured": 12712,
+      "gold_total": 31335,
+      "without_implicit_captured": 9902,
+      "without_implicit_total": 25963,
+      "review_chars": 234461,
+      "all_chars": 584679,
+      "char_recall": 0.405680548906973,
+      "unit_precision": 0.07535641547861507,
+      "unit_recall": 0.23617021276595745,
+      "without_implicit_recall": 0.38138889958787503,
+      "review_char_fraction": 0.401008074516102,
+      "clean_review_units": 1362
+    },
+    "evidence": {
+      "review_units": 1473,
+      "all_units": 7048,
+      "positive_review_units": 220,
+      "all_positive_units": 470,
+      "gold_captured": 20102,
+      "gold_total": 31335,
+      "without_implicit_captured": 15623,
+      "without_implicit_total": 25963,
+      "review_chars": 137329,
+      "all_chars": 584679,
+      "char_recall": 0.6415190681346737,
+      "unit_precision": 0.1493550577053632,
+      "unit_recall": 0.46808510638297873,
+      "without_implicit_recall": 0.6017409390286177,
+      "review_char_fraction": 0.23487930984352098,
+      "clean_review_units": 1253
+    },
+    "extension": {
+      "review_units": 1473,
+      "all_units": 7048,
+      "positive_review_units": 230,
+      "all_positive_units": 470,
+      "gold_captured": 20359,
+      "gold_total": 31335,
+      "without_implicit_captured": 16105,
+      "without_implicit_total": 25963,
+      "review_chars": 132565,
+      "all_chars": 584679,
+      "char_recall": 0.6497207595340674,
+      "unit_precision": 0.1561439239646979,
+      "unit_recall": 0.48936170212765956,
+      "without_implicit_recall": 0.6203058198205138,
+      "review_char_fraction": 0.22673124911276102,
+      "clean_review_units": 1243
+    },
+    "variation": {
+      "review_units": 1473,
+      "all_units": 7048,
+      "positive_review_units": 208,
+      "all_positive_units": 470,
+      "gold_captured": 15771,
+      "gold_total": 31335,
+      "without_implicit_captured": 12463,
+      "without_implicit_total": 25963,
+      "review_chars": 105628,
+      "all_chars": 584679,
+      "char_recall": 0.5033030157970321,
+      "unit_precision": 0.14120841819416158,
+      "unit_recall": 0.4425531914893617,
+      "without_implicit_recall": 0.4800292724261449,
+      "review_char_fraction": 0.18065981504381037,
+      "clean_review_units": 1265
+    },
+    "answer": {
+      "review_units": 1473,
+      "all_units": 7048,
+      "positive_review_units": 120,
+      "all_positive_units": 470,
+      "gold_captured": 7979,
+      "gold_total": 31335,
+      "without_implicit_captured": 6145,
+      "without_implicit_total": 25963,
+      "review_chars": 113111,
+      "all_chars": 584679,
+      "char_recall": 0.2546353917344822,
+      "unit_precision": 0.0814663951120163,
+      "unit_recall": 0.2553191489361702,
+      "without_implicit_recall": 0.23668297192158072,
+      "review_char_fraction": 0.19345829078862076,
+      "clean_review_units": 1353
+    }
+  },
+  "primary": {
+    "status": "missed",
+    "delta": 0.008201691399393649,
+    "ci95": [
+      -0.027831871585698557,
+      0.048773027860720936
+    ],
+    "undefined_draws": 0,
+    "undefined_indices": []
+  },
+  "curves": {
+    "0.05": {
+      "char_distance": {
+        "review_units": 422,
+        "all_units": 7048,
+        "positive_review_units": 24,
+        "all_positive_units": 470,
+        "gold_captured": 523,
+        "gold_total": 31335,
+        "without_implicit_captured": 336,
+        "without_implicit_total": 25963,
+        "review_chars": 5003,
+        "all_chars": 584679,
+        "char_recall": 0.016690601563746608,
+        "unit_precision": 0.05687203791469194,
+        "unit_recall": 0.05106382978723404,
+        "without_implicit_recall": 0.012941493664060394,
+        "review_char_fraction": 0.00855683203946097,
+        "clean_review_units": 398
+      },
+      "context_novelty": {
+        "review_units": 422,
+        "all_units": 7048,
+        "positive_review_units": 33,
+        "all_positive_units": 470,
+        "gold_captured": 1173,
+        "gold_total": 31335,
+        "without_implicit_captured": 559,
+        "without_implicit_total": 25963,
+        "review_chars": 12263,
+        "all_chars": 584679,
+        "char_recall": 0.03743417903303016,
+        "unit_precision": 0.07819905213270142,
+        "unit_recall": 0.07021276595744681,
+        "without_implicit_recall": 0.021530639756576667,
+        "review_char_fraction": 0.020973901918830674,
+        "clean_review_units": 389
+      },
+      "hash": {
+        "review_units": 422,
+        "all_units": 7048,
+        "positive_review_units": 37,
+        "all_positive_units": 470,
+        "gold_captured": 2860,
+        "gold_total": 31335,
+        "without_implicit_captured": 2321,
+        "without_implicit_total": 25963,
+        "review_chars": 36419,
+        "all_chars": 584679,
+        "char_recall": 0.09127174086484761,
+        "unit_precision": 0.08767772511848342,
+        "unit_recall": 0.07872340425531915,
+        "without_implicit_recall": 0.08939644879251242,
+        "review_char_fraction": 0.06228887988109715,
+        "clean_review_units": 385
+      },
+      "late": {
+        "review_units": 422,
+        "all_units": 7048,
+        "positive_review_units": 35,
+        "all_positive_units": 470,
+        "gold_captured": 3543,
+        "gold_total": 31335,
+        "without_implicit_captured": 2782,
+        "without_implicit_total": 25963,
+        "review_chars": 49452,
+        "all_chars": 584679,
+        "char_recall": 0.11306845380564863,
+        "unit_precision": 0.08293838862559241,
+        "unit_recall": 0.07446808510638298,
+        "without_implicit_recall": 0.10715248623040481,
+        "review_char_fraction": 0.08457974375683067,
+        "clean_review_units": 387
+      },
+      "long": {
+        "review_units": 422,
+        "all_units": 7048,
+        "positive_review_units": 26,
+        "all_positive_units": 470,
+        "gold_captured": 3303,
+        "gold_total": 31335,
+        "without_implicit_captured": 2819,
+        "without_implicit_total": 25963,
+        "review_chars": 83046,
+        "all_chars": 584679,
+        "char_recall": 0.10540928674006701,
+        "unit_precision": 0.061611374407582936,
+        "unit_recall": 0.05531914893617021,
+        "without_implicit_recall": 0.10857759118745908,
+        "review_char_fraction": 0.14203691256227777,
+        "clean_review_units": 396
+      },
+      "evidence": {
+        "review_units": 422,
+        "all_units": 7048,
+        "positive_review_units": 72,
+        "all_positive_units": 470,
+        "gold_captured": 8097,
+        "gold_total": 31335,
+        "without_implicit_captured": 6557,
+        "without_implicit_total": 25963,
+        "review_chars": 47546,
+        "all_chars": 584679,
+        "char_recall": 0.2584011488750598,
+        "unit_precision": 0.17061611374407584,
+        "unit_recall": 0.15319148936170213,
+        "without_implicit_recall": 0.25255170820013095,
+        "review_char_fraction": 0.08131983532844518,
+        "clean_review_units": 350
+      },
+      "extension": {
+        "review_units": 422,
+        "all_units": 7048,
+        "positive_review_units": 83,
+        "all_positive_units": 470,
+        "gold_captured": 8583,
+        "gold_total": 31335,
+        "without_implicit_captured": 7239,
+        "without_implicit_total": 25963,
+        "review_chars": 43831,
+        "all_chars": 584679,
+        "char_recall": 0.2739109621828626,
+        "unit_precision": 0.1966824644549763,
+        "unit_recall": 0.17659574468085107,
+        "without_implicit_recall": 0.2788198590301583,
+        "review_char_fraction": 0.07496592147143988,
+        "clean_review_units": 339
+      },
+      "variation": {
+        "review_units": 422,
+        "all_units": 7048,
+        "positive_review_units": 64,
+        "all_positive_units": 470,
+        "gold_captured": 4272,
+        "gold_total": 31335,
+        "without_implicit_captured": 2939,
+        "without_implicit_total": 25963,
+        "review_chars": 23105,
+        "all_chars": 584679,
+        "char_recall": 0.1363331737673528,
+        "unit_precision": 0.15165876777251186,
+        "unit_recall": 0.13617021276595745,
+        "without_implicit_recall": 0.11319955321033778,
+        "review_char_fraction": 0.039517410408104275,
+        "clean_review_units": 358
+      },
+      "answer": {
+        "review_units": 422,
+        "all_units": 7048,
+        "positive_review_units": 16,
+        "all_positive_units": 470,
+        "gold_captured": 947,
+        "gold_total": 31335,
+        "without_implicit_captured": 530,
+        "without_implicit_total": 25963,
+        "review_chars": 31503,
+        "all_chars": 584679,
+        "char_recall": 0.030221796712940802,
+        "unit_precision": 0.037914691943127965,
+        "unit_recall": 0.03404255319148936,
+        "without_implicit_recall": 0.020413665601047643,
+        "review_char_fraction": 0.053880847439364166,
+        "clean_review_units": 406
+      }
+    },
+    "0.1": {
+      "char_distance": {
+        "review_units": 773,
+        "all_units": 7048,
+        "positive_review_units": 54,
+        "all_positive_units": 470,
+        "gold_captured": 1228,
+        "gold_total": 31335,
+        "without_implicit_captured": 571,
+        "without_implicit_total": 25963,
+        "review_chars": 11027,
+        "all_chars": 584679,
+        "char_recall": 0.03918940481889261,
+        "unit_precision": 0.06985769728331177,
+        "unit_recall": 0.1148936170212766,
+        "without_implicit_recall": 0.02199283595886454,
+        "review_char_fraction": 0.01885992142697104,
+        "clean_review_units": 719
+      },
+      "context_novelty": {
+        "review_units": 773,
+        "all_units": 7048,
+        "positive_review_units": 86,
+        "all_positive_units": 470,
+        "gold_captured": 4141,
+        "gold_total": 31335,
+        "without_implicit_captured": 2825,
+        "without_implicit_total": 25963,
+        "review_chars": 28955,
+        "all_chars": 584679,
+        "char_recall": 0.1321525450773895,
+        "unit_precision": 0.111254851228978,
+        "unit_recall": 0.1829787234042553,
+        "without_implicit_recall": 0.10880868928860302,
+        "review_char_fraction": 0.049522900600158376,
+        "clean_review_units": 687
+      },
+      "hash": {
+        "review_units": 773,
+        "all_units": 7048,
+        "positive_review_units": 59,
+        "all_positive_units": 470,
+        "gold_captured": 4287,
+        "gold_total": 31335,
+        "without_implicit_captured": 3416,
+        "without_implicit_total": 25963,
+        "review_chars": 64364,
+        "all_chars": 584679,
+        "char_recall": 0.13681187170895165,
+        "unit_precision": 0.07632600258732213,
+        "unit_recall": 0.125531914893617,
+        "without_implicit_recall": 0.13157185225128068,
+        "review_char_fraction": 0.1100843368754479,
+        "clean_review_units": 714
+      },
+      "late": {
+        "review_units": 773,
+        "all_units": 7048,
+        "positive_review_units": 77,
+        "all_positive_units": 470,
+        "gold_captured": 6689,
+        "gold_total": 31335,
+        "without_implicit_captured": 5215,
+        "without_implicit_total": 25963,
+        "review_chars": 83233,
+        "all_chars": 584679,
+        "char_recall": 0.21346736875698102,
+        "unit_precision": 0.09961190168175937,
+        "unit_recall": 0.16382978723404254,
+        "without_implicit_recall": 0.20086276624427069,
+        "review_char_fraction": 0.14235674618038274,
+        "clean_review_units": 696
+      },
+      "long": {
+        "review_units": 773,
+        "all_units": 7048,
+        "positive_review_units": 55,
+        "all_positive_units": 470,
+        "gold_captured": 6973,
+        "gold_total": 31335,
+        "without_implicit_captured": 5490,
+        "without_implicit_total": 25963,
+        "review_chars": 139003,
+        "all_chars": 584679,
+        "char_recall": 0.22253071645125258,
+        "unit_precision": 0.07115135834411385,
+        "unit_recall": 0.11702127659574468,
+        "without_implicit_recall": 0.21145476254670106,
+        "review_char_fraction": 0.23774241934463183,
+        "clean_review_units": 718
+      },
+      "evidence": {
+        "review_units": 773,
+        "all_units": 7048,
+        "positive_review_units": 135,
+        "all_positive_units": 470,
+        "gold_captured": 14028,
+        "gold_total": 31335,
+        "without_implicit_captured": 11201,
+        "without_implicit_total": 25963,
+        "review_chars": 78852,
+        "all_chars": 584679,
+        "char_recall": 0.44767831498324556,
+        "unit_precision": 0.17464424320827943,
+        "unit_recall": 0.2872340425531915,
+        "without_implicit_recall": 0.4314216384855371,
+        "review_char_fraction": 0.13486374574766666,
+        "clean_review_units": 638
+      },
+      "extension": {
+        "review_units": 773,
+        "all_units": 7048,
+        "positive_review_units": 143,
+        "all_positive_units": 470,
+        "gold_captured": 14463,
+        "gold_total": 31335,
+        "without_implicit_captured": 11538,
+        "without_implicit_total": 25963,
+        "review_chars": 75753,
+        "all_chars": 584679,
+        "char_recall": 0.46156055528961226,
+        "unit_precision": 0.18499353169469598,
+        "unit_recall": 0.30425531914893617,
+        "without_implicit_recall": 0.44440164849978814,
+        "review_char_fraction": 0.12956340145618364,
+        "clean_review_units": 630
+      },
+      "variation": {
+        "review_units": 773,
+        "all_units": 7048,
+        "positive_review_units": 119,
+        "all_positive_units": 470,
+        "gold_captured": 8650,
+        "gold_total": 31335,
+        "without_implicit_captured": 6547,
+        "without_implicit_total": 25963,
+        "review_chars": 49361,
+        "all_chars": 584679,
+        "char_recall": 0.27604914632200417,
+        "unit_precision": 0.1539456662354463,
+        "unit_recall": 0.2531914893617021,
+        "without_implicit_recall": 0.2521665446982244,
+        "review_char_fraction": 0.0844241027982876,
+        "clean_review_units": 654
+      },
+      "answer": {
+        "review_units": 773,
+        "all_units": 7048,
+        "positive_review_units": 41,
+        "all_positive_units": 470,
+        "gold_captured": 2973,
+        "gold_total": 31335,
+        "without_implicit_captured": 2090,
+        "without_implicit_total": 25963,
+        "review_chars": 58475,
+        "all_chars": 584679,
+        "char_recall": 0.0948779320248923,
+        "unit_precision": 0.05304010349288486,
+        "unit_recall": 0.08723404255319149,
+        "without_implicit_recall": 0.0804991718984709,
+        "review_char_fraction": 0.10001214341544677,
+        "clean_review_units": 732
+      }
+    },
+    "0.2": {
+      "char_distance": {
+        "review_units": 1473,
+        "all_units": 7048,
+        "positive_review_units": 110,
+        "all_positive_units": 470,
+        "gold_captured": 2900,
+        "gold_total": 31335,
+        "without_implicit_captured": 2239,
+        "without_implicit_total": 25963,
+        "review_chars": 29936,
+        "all_chars": 584679,
+        "char_recall": 0.09254826870911122,
+        "unit_precision": 0.0746775288526816,
+        "unit_recall": 0.23404255319148937,
+        "without_implicit_recall": 0.08623810807687864,
+        "review_char_fraction": 0.051200744340056684,
+        "clean_review_units": 1363
+      },
+      "context_novelty": {
+        "review_units": 1473,
+        "all_units": 7048,
+        "positive_review_units": 167,
+        "all_positive_units": 470,
+        "gold_captured": 10490,
+        "gold_total": 31335,
+        "without_implicit_captured": 8078,
+        "without_implicit_total": 25963,
+        "review_chars": 81774,
+        "all_chars": 584679,
+        "char_recall": 0.3347694271581299,
+        "unit_precision": 0.11337406653088934,
+        "unit_recall": 0.3553191489361702,
+        "without_implicit_recall": 0.31113507684011865,
+        "review_char_fraction": 0.1398613598230824,
+        "clean_review_units": 1306
+      },
+      "hash": {
+        "review_units": 1473,
+        "all_units": 7048,
+        "positive_review_units": 95,
+        "all_positive_units": 470,
+        "gold_captured": 7035,
+        "gold_total": 31335,
+        "without_implicit_captured": 5860,
+        "without_implicit_total": 25963,
+        "review_chars": 122759,
+        "all_chars": 584679,
+        "char_recall": 0.22450933460986117,
+        "unit_precision": 0.06449422946367957,
+        "unit_recall": 0.20212765957446807,
+        "without_implicit_recall": 0.22570581211724378,
+        "review_char_fraction": 0.20995965307459308,
+        "clean_review_units": 1378
+      },
+      "late": {
+        "review_units": 1473,
+        "all_units": 7048,
+        "positive_review_units": 147,
+        "all_positive_units": 470,
+        "gold_captured": 11298,
+        "gold_total": 31335,
+        "without_implicit_captured": 9166,
+        "without_implicit_total": 25963,
+        "review_chars": 142653,
+        "all_chars": 584679,
+        "char_recall": 0.3605552896122547,
+        "unit_precision": 0.09979633401221996,
+        "unit_recall": 0.3127659574468085,
+        "without_implicit_recall": 0.3530408658475523,
+        "review_char_fraction": 0.2439851610883921,
+        "clean_review_units": 1326
+      },
+      "long": {
+        "review_units": 1473,
+        "all_units": 7048,
+        "positive_review_units": 111,
+        "all_positive_units": 470,
+        "gold_captured": 12712,
+        "gold_total": 31335,
+        "without_implicit_captured": 9902,
+        "without_implicit_total": 25963,
+        "review_chars": 234461,
+        "all_chars": 584679,
+        "char_recall": 0.405680548906973,
+        "unit_precision": 0.07535641547861507,
+        "unit_recall": 0.23617021276595745,
+        "without_implicit_recall": 0.38138889958787503,
+        "review_char_fraction": 0.401008074516102,
+        "clean_review_units": 1362
+      },
+      "evidence": {
+        "review_units": 1473,
+        "all_units": 7048,
+        "positive_review_units": 220,
+        "all_positive_units": 470,
+        "gold_captured": 20102,
+        "gold_total": 31335,
+        "without_implicit_captured": 15623,
+        "without_implicit_total": 25963,
+        "review_chars": 137329,
+        "all_chars": 584679,
+        "char_recall": 0.6415190681346737,
+        "unit_precision": 0.1493550577053632,
+        "unit_recall": 0.46808510638297873,
+        "without_implicit_recall": 0.6017409390286177,
+        "review_char_fraction": 0.23487930984352098,
+        "clean_review_units": 1253
+      },
+      "extension": {
+        "review_units": 1473,
+        "all_units": 7048,
+        "positive_review_units": 230,
+        "all_positive_units": 470,
+        "gold_captured": 20359,
+        "gold_total": 31335,
+        "without_implicit_captured": 16105,
+        "without_implicit_total": 25963,
+        "review_chars": 132565,
+        "all_chars": 584679,
+        "char_recall": 0.6497207595340674,
+        "unit_precision": 0.1561439239646979,
+        "unit_recall": 0.48936170212765956,
+        "without_implicit_recall": 0.6203058198205138,
+        "review_char_fraction": 0.22673124911276102,
+        "clean_review_units": 1243
+      },
+      "variation": {
+        "review_units": 1473,
+        "all_units": 7048,
+        "positive_review_units": 208,
+        "all_positive_units": 470,
+        "gold_captured": 15771,
+        "gold_total": 31335,
+        "without_implicit_captured": 12463,
+        "without_implicit_total": 25963,
+        "review_chars": 105628,
+        "all_chars": 584679,
+        "char_recall": 0.5033030157970321,
+        "unit_precision": 0.14120841819416158,
+        "unit_recall": 0.4425531914893617,
+        "without_implicit_recall": 0.4800292724261449,
+        "review_char_fraction": 0.18065981504381037,
+        "clean_review_units": 1265
+      },
+      "answer": {
+        "review_units": 1473,
+        "all_units": 7048,
+        "positive_review_units": 120,
+        "all_positive_units": 470,
+        "gold_captured": 7979,
+        "gold_total": 31335,
+        "without_implicit_captured": 6145,
+        "without_implicit_total": 25963,
+        "review_chars": 113111,
+        "all_chars": 584679,
+        "char_recall": 0.2546353917344822,
+        "unit_precision": 0.0814663951120163,
+        "unit_recall": 0.2553191489361702,
+        "without_implicit_recall": 0.23668297192158072,
+        "review_char_fraction": 0.19345829078862076,
+        "clean_review_units": 1353
+      }
+    },
+    "0.3": {
+      "char_distance": {
+        "review_units": 2184,
+        "all_units": 7048,
+        "positive_review_units": 173,
+        "all_positive_units": 470,
+        "gold_captured": 6746,
+        "gold_total": 31335,
+        "without_implicit_captured": 5432,
+        "without_implicit_total": 25963,
+        "review_chars": 65136,
+        "all_chars": 584679,
+        "char_recall": 0.21528642093505665,
+        "unit_precision": 0.07921245421245421,
+        "unit_recall": 0.3680851063829787,
+        "without_implicit_recall": 0.20922081423564304,
+        "review_char_fraction": 0.11140471951275828,
+        "clean_review_units": 2011
+      },
+      "context_novelty": {
+        "review_units": 2184,
+        "all_units": 7048,
+        "positive_review_units": 251,
+        "all_positive_units": 470,
+        "gold_captured": 17234,
+        "gold_total": 31335,
+        "without_implicit_captured": 13627,
+        "without_implicit_total": 25963,
+        "review_chars": 147398,
+        "all_chars": 584679,
+        "char_recall": 0.5499920217009734,
+        "unit_precision": 0.11492673992673992,
+        "unit_recall": 0.5340425531914894,
+        "without_implicit_recall": 0.5248623040480684,
+        "review_char_fraction": 0.25210072535528044,
+        "clean_review_units": 1933
+      },
+      "hash": {
+        "review_units": 2184,
+        "all_units": 7048,
+        "positive_review_units": 139,
+        "all_positive_units": 470,
+        "gold_captured": 9677,
+        "gold_total": 31335,
+        "without_implicit_captured": 8251,
+        "without_implicit_total": 25963,
+        "review_chars": 183703,
+        "all_chars": 584679,
+        "char_recall": 0.30882399872347216,
+        "unit_precision": 0.06364468864468864,
+        "unit_recall": 0.2957446808510638,
+        "without_implicit_recall": 0.3177984054231021,
+        "review_char_fraction": 0.3141946264531478,
+        "clean_review_units": 2045
+      },
+      "late": {
+        "review_units": 2184,
+        "all_units": 7048,
+        "positive_review_units": 216,
+        "all_positive_units": 470,
+        "gold_captured": 15831,
+        "gold_total": 31335,
+        "without_implicit_captured": 12993,
+        "without_implicit_total": 25963,
+        "review_chars": 201155,
+        "all_chars": 584679,
+        "char_recall": 0.5052178075634275,
+        "unit_precision": 0.0989010989010989,
+        "unit_recall": 0.4595744680851064,
+        "without_implicit_recall": 0.5004429380271925,
+        "review_char_fraction": 0.3440434836893406,
+        "clean_review_units": 1968
+      },
+      "long": {
+        "review_units": 2184,
+        "all_units": 7048,
+        "positive_review_units": 170,
+        "all_positive_units": 470,
+        "gold_captured": 18638,
+        "gold_total": 31335,
+        "without_implicit_captured": 15164,
+        "without_implicit_total": 25963,
+        "review_chars": 316767,
+        "all_chars": 584679,
+        "char_recall": 0.5947981490346258,
+        "unit_precision": 0.07783882783882784,
+        "unit_recall": 0.3617021276595745,
+        "without_implicit_recall": 0.5840619342911065,
+        "review_char_fraction": 0.54177933532759,
+        "clean_review_units": 2014
+      },
+      "evidence": {
+        "review_units": 2184,
+        "all_units": 7048,
+        "positive_review_units": 291,
+        "all_positive_units": 470,
+        "gold_captured": 24099,
+        "gold_total": 31335,
+        "without_implicit_captured": 19457,
+        "without_implicit_total": 25963,
+        "review_chars": 192160,
+        "all_chars": 584679,
+        "char_recall": 0.7690761129727142,
+        "unit_precision": 0.13324175824175824,
+        "unit_recall": 0.6191489361702127,
+        "without_implicit_recall": 0.7494126256595925,
+        "review_char_fraction": 0.3286589735564301,
+        "clean_review_units": 1893
+      },
+      "extension": {
+        "review_units": 2184,
+        "all_units": 7048,
+        "positive_review_units": 299,
+        "all_positive_units": 470,
+        "gold_captured": 24484,
+        "gold_total": 31335,
+        "without_implicit_captured": 19812,
+        "without_implicit_total": 25963,
+        "review_chars": 186684,
+        "all_chars": 584679,
+        "char_recall": 0.7813626934737514,
+        "unit_precision": 0.13690476190476192,
+        "unit_recall": 0.6361702127659574,
+        "without_implicit_recall": 0.7630859299772753,
+        "review_char_fraction": 0.31929315060058594,
+        "clean_review_units": 1885
+      },
+      "variation": {
+        "review_units": 2184,
+        "all_units": 7048,
+        "positive_review_units": 282,
+        "all_positive_units": 470,
+        "gold_captured": 21658,
+        "gold_total": 31335,
+        "without_implicit_captured": 17198,
+        "without_implicit_total": 25963,
+        "review_chars": 167398,
+        "all_chars": 584679,
+        "char_recall": 0.6911760012765279,
+        "unit_precision": 0.12912087912087913,
+        "unit_recall": 0.6,
+        "without_implicit_recall": 0.6624041905789008,
+        "review_char_fraction": 0.28630752943067905,
+        "clean_review_units": 1902
+      },
+      "answer": {
+        "review_units": 2184,
+        "all_units": 7048,
+        "positive_review_units": 192,
+        "all_positive_units": 470,
+        "gold_captured": 12664,
+        "gold_total": 31335,
+        "without_implicit_captured": 10457,
+        "without_implicit_total": 25963,
+        "review_chars": 168792,
+        "all_chars": 584679,
+        "char_recall": 0.4041487154938567,
+        "unit_precision": 0.08791208791208792,
+        "unit_recall": 0.4085106382978723,
+        "without_implicit_recall": 0.4027654739436891,
+        "review_char_fraction": 0.2886917436747343,
+        "clean_review_units": 1992
+      }
+    },
+    "0.5": {
+      "char_distance": {
+        "review_units": 3562,
+        "all_units": 7048,
+        "positive_review_units": 309,
+        "all_positive_units": 470,
+        "gold_captured": 17280,
+        "gold_total": 31335,
+        "without_implicit_captured": 14002,
+        "without_implicit_total": 25963,
+        "review_chars": 177562,
+        "all_chars": 584679,
+        "char_recall": 0.5514600287218765,
+        "unit_precision": 0.08674901740595171,
+        "unit_recall": 0.6574468085106383,
+        "without_implicit_recall": 0.5393059353695644,
+        "review_char_fraction": 0.30369142726179665,
+        "clean_review_units": 3253
+      },
+      "context_novelty": {
+        "review_units": 3562,
+        "all_units": 7048,
+        "positive_review_units": 346,
+        "all_positive_units": 470,
+        "gold_captured": 25101,
+        "gold_total": 31335,
+        "without_implicit_captured": 19870,
+        "without_implicit_total": 25963,
+        "review_chars": 294075,
+        "all_chars": 584679,
+        "char_recall": 0.8010531354715175,
+        "unit_precision": 0.09713644020213363,
+        "unit_recall": 0.7361702127659574,
+        "without_implicit_recall": 0.7653198782883334,
+        "review_char_fraction": 0.5029682954236427,
+        "clean_review_units": 3216
+      },
+      "hash": {
+        "review_units": 3562,
+        "all_units": 7048,
+        "positive_review_units": 235,
+        "all_positive_units": 470,
+        "gold_captured": 15362,
+        "gold_total": 31335,
+        "without_implicit_captured": 12531,
+        "without_implicit_total": 25963,
+        "review_chars": 294124,
+        "all_chars": 584679,
+        "char_recall": 0.49025051858943675,
+        "unit_precision": 0.06597417181358788,
+        "unit_recall": 0.5,
+        "without_implicit_recall": 0.4826483842391095,
+        "review_char_fraction": 0.5030521020936275,
+        "clean_review_units": 3327
+      },
+      "late": {
+        "review_units": 3562,
+        "all_units": 7048,
+        "positive_review_units": 306,
+        "all_positive_units": 470,
+        "gold_captured": 20825,
+        "gold_total": 31335,
+        "without_implicit_captured": 16889,
+        "without_implicit_total": 25963,
+        "review_chars": 310130,
+        "all_chars": 584679,
+        "char_recall": 0.6645923089197383,
+        "unit_precision": 0.08590679393599102,
+        "unit_recall": 0.6510638297872341,
+        "without_implicit_recall": 0.650502638369988,
+        "review_char_fraction": 0.5304278073951689,
+        "clean_review_units": 3256
+      },
+      "long": {
+        "review_units": 3562,
+        "all_units": 7048,
+        "positive_review_units": 263,
+        "all_positive_units": 470,
+        "gold_captured": 25474,
+        "gold_total": 31335,
+        "without_implicit_captured": 20902,
+        "without_implicit_total": 25963,
+        "review_chars": 444367,
+        "all_chars": 584679,
+        "char_recall": 0.8129567576192755,
+        "unit_precision": 0.0738349241998877,
+        "unit_recall": 0.5595744680851064,
+        "without_implicit_recall": 0.8050687516850903,
+        "review_char_fraction": 0.7600187453286333,
+        "clean_review_units": 3299
+      },
+      "evidence": {
+        "review_units": 3562,
+        "all_units": 7048,
+        "positive_review_units": 373,
+        "all_positive_units": 470,
+        "gold_captured": 27524,
+        "gold_total": 31335,
+        "without_implicit_captured": 22175,
+        "without_implicit_total": 25963,
+        "review_chars": 299806,
+        "all_chars": 584679,
+        "char_recall": 0.8783788096377853,
+        "unit_precision": 0.1047164514317799,
+        "unit_recall": 0.7936170212765957,
+        "without_implicit_recall": 0.8541000654777954,
+        "review_char_fraction": 0.5127702551314482,
+        "clean_review_units": 3189
+      },
+      "extension": {
+        "review_units": 3562,
+        "all_units": 7048,
+        "positive_review_units": 384,
+        "all_positive_units": 470,
+        "gold_captured": 28265,
+        "gold_total": 31335,
+        "without_implicit_captured": 23238,
+        "without_implicit_total": 25963,
+        "review_chars": 293170,
+        "all_chars": 584679,
+        "char_recall": 0.9020264879527685,
+        "unit_precision": 0.10780460415496912,
+        "unit_recall": 0.8170212765957446,
+        "without_implicit_recall": 0.8950429457304626,
+        "review_char_fraction": 0.5014204375392309,
+        "clean_review_units": 3178
+      },
+      "variation": {
+        "review_units": 3562,
+        "all_units": 7048,
+        "positive_review_units": 370,
+        "all_positive_units": 470,
+        "gold_captured": 28219,
+        "gold_total": 31335,
+        "without_implicit_captured": 23215,
+        "without_implicit_total": 25963,
+        "review_chars": 289498,
+        "all_chars": 584679,
+        "char_recall": 0.9005584809318653,
+        "unit_precision": 0.10387422796181921,
+        "unit_recall": 0.7872340425531915,
+        "without_implicit_recall": 0.8941570696760774,
+        "review_char_fraction": 0.4951400683109877,
+        "clean_review_units": 3192
+      },
+      "answer": {
+        "review_units": 3562,
+        "all_units": 7048,
+        "positive_review_units": 325,
+        "all_positive_units": 470,
+        "gold_captured": 21657,
+        "gold_total": 31335,
+        "without_implicit_captured": 17976,
+        "without_implicit_total": 25963,
+        "review_chars": 274975,
+        "all_chars": 584679,
+        "char_recall": 0.6911440880804213,
+        "unit_precision": 0.09124087591240876,
+        "unit_recall": 0.6914893617021277,
+        "without_implicit_recall": 0.6923699110272311,
+        "review_char_fraction": 0.470300797531637,
+        "clean_review_units": 3237
+      }
+    }
+  },
+  "quality_counts": {
+    "good": 875,
+    "incorrect_refusal": 24,
+    "truncated": 1
+  },
+  "gold_outside_units": 269,
+  "secondary": {
+    "scope": "Descriptive only; no secondary success claim or human-usability measurement.",
+    "type_denominator": "Gold characters covered by a trimmed review unit; report outside-unit gold separately.",
+    "empty_answer_secondary_risk": 0,
+    "policies": {
+      "char_distance": {
+        "response_auroc": 0.7067778716216216,
+        "per_generator": {
+          "0": {
+            "gold_captured": 86,
+            "gold_total": 682,
+            "review_units": 100,
+            "positive_review_units": 6,
+            "char_recall": 0.12609970674486803
+          },
+          "1": {
+            "gold_captured": 0,
+            "gold_total": 99,
+            "review_units": 33,
+            "positive_review_units": 0,
+            "char_recall": 0.0
+          },
+          "2": {
+            "gold_captured": 512,
+            "gold_total": 7037,
+            "review_units": 361,
+            "positive_review_units": 14,
+            "char_recall": 0.07275827767514566
+          },
+          "3": {
+            "gold_captured": 977,
+            "gold_total": 8000,
+            "review_units": 199,
+            "positive_review_units": 25,
+            "char_recall": 0.122125
+          },
+          "4": {
+            "gold_captured": 870,
+            "gold_total": 10280,
+            "review_units": 558,
+            "positive_review_units": 43,
+            "char_recall": 0.08463035019455253
+          },
+          "5": {
+            "gold_captured": 455,
+            "gold_total": 5237,
+            "review_units": 222,
+            "positive_review_units": 22,
+            "char_recall": 0.08688180255871682
+          }
+        },
+        "annotation_types": {
+          "Evident Baseless Info": {
+            "captured": 1785,
+            "unit_covered_total": 23197,
+            "unit_covered_recall": 0.07694960555244212
+          },
+          "Evident Conflict": {
+            "captured": 203,
+            "unit_covered_total": 2341,
+            "unit_covered_recall": 0.08671507902605724
+          },
+          "Subtle Baseless Info": {
+            "captured": 912,
+            "unit_covered_total": 5528,
+            "unit_covered_recall": 0.1649782923299566
+          }
+        }
+      },
+      "context_novelty": {
+        "response_auroc": 0.7017567567567567,
+        "per_generator": {
+          "0": {
+            "gold_captured": 88,
+            "gold_total": 682,
+            "review_units": 88,
+            "positive_review_units": 7,
+            "char_recall": 0.12903225806451613
+          },
+          "1": {
+            "gold_captured": 0,
+            "gold_total": 99,
+            "review_units": 24,
+            "positive_review_units": 0,
+            "char_recall": 0.0
+          },
+          "2": {
+            "gold_captured": 2590,
+            "gold_total": 7037,
+            "review_units": 349,
+            "positive_review_units": 33,
+            "char_recall": 0.36805456870825637
+          },
+          "3": {
+            "gold_captured": 2280,
+            "gold_total": 8000,
+            "review_units": 253,
+            "positive_review_units": 27,
+            "char_recall": 0.285
+          },
+          "4": {
+            "gold_captured": 3211,
+            "gold_total": 10280,
+            "review_units": 584,
+            "positive_review_units": 65,
+            "char_recall": 0.31235408560311284
+          },
+          "5": {
+            "gold_captured": 2321,
+            "gold_total": 5237,
+            "review_units": 175,
+            "positive_review_units": 35,
+            "char_recall": 0.4431926675577621
+          }
+        },
+        "annotation_types": {
+          "Evident Baseless Info": {
+            "captured": 7714,
+            "unit_covered_total": 23197,
+            "unit_covered_recall": 0.3325430012501617
+          },
+          "Evident Conflict": {
+            "captured": 411,
+            "unit_covered_total": 2341,
+            "unit_covered_recall": 0.17556599743699275
+          },
+          "Subtle Baseless Info": {
+            "captured": 2365,
+            "unit_covered_total": 5528,
+            "unit_covered_recall": 0.427821997105644
+          }
+        }
+      },
+      "hash": {
+        "response_auroc": 0.6047550675675676,
+        "per_generator": {
+          "0": {
+            "gold_captured": 89,
+            "gold_total": 682,
+            "review_units": 151,
+            "positive_review_units": 2,
+            "char_recall": 0.13049853372434017
+          },
+          "1": {
+            "gold_captured": 0,
+            "gold_total": 99,
+            "review_units": 165,
+            "positive_review_units": 0,
+            "char_recall": 0.0
+          },
+          "2": {
+            "gold_captured": 1554,
+            "gold_total": 7037,
+            "review_units": 305,
+            "positive_review_units": 20,
+            "char_recall": 0.2208327412249538
+          },
+          "3": {
+            "gold_captured": 1667,
+            "gold_total": 8000,
+            "review_units": 264,
+            "positive_review_units": 16,
+            "char_recall": 0.208375
+          },
+          "4": {
+            "gold_captured": 2251,
+            "gold_total": 10280,
+            "review_units": 387,
+            "positive_review_units": 35,
+            "char_recall": 0.21896887159533074
+          },
+          "5": {
+            "gold_captured": 1474,
+            "gold_total": 5237,
+            "review_units": 201,
+            "positive_review_units": 22,
+            "char_recall": 0.28145885048692
+          }
+        },
+        "annotation_types": {
+          "Evident Baseless Info": {
+            "captured": 5438,
+            "unit_covered_total": 23197,
+            "unit_covered_recall": 0.23442686554295813
+          },
+          "Evident Conflict": {
+            "captured": 291,
+            "unit_covered_total": 2341,
+            "unit_covered_recall": 0.12430585219991457
+          },
+          "Subtle Baseless Info": {
+            "captured": 1306,
+            "unit_covered_total": 5528,
+            "unit_covered_recall": 0.2362518089725036
+          }
+        }
+      },
+      "late": {
+        "response_auroc": 0.6931038851351351,
+        "per_generator": {
+          "0": {
+            "gold_captured": 251,
+            "gold_total": 682,
+            "review_units": 127,
+            "positive_review_units": 5,
+            "char_recall": 0.3680351906158358
+          },
+          "1": {
+            "gold_captured": 99,
+            "gold_total": 99,
+            "review_units": 168,
+            "positive_review_units": 1,
+            "char_recall": 1.0
+          },
+          "2": {
+            "gold_captured": 2996,
+            "gold_total": 7037,
+            "review_units": 304,
+            "positive_review_units": 33,
+            "char_recall": 0.4257496092084695
+          },
+          "3": {
+            "gold_captured": 2458,
+            "gold_total": 8000,
+            "review_units": 283,
+            "positive_review_units": 29,
+            "char_recall": 0.30725
+          },
+          "4": {
+            "gold_captured": 3676,
+            "gold_total": 10280,
+            "review_units": 398,
+            "positive_review_units": 51,
+            "char_recall": 0.3575875486381323
+          },
+          "5": {
+            "gold_captured": 1818,
+            "gold_total": 5237,
+            "review_units": 193,
+            "positive_review_units": 28,
+            "char_recall": 0.3471453122016422
+          }
+        },
+        "annotation_types": {
+          "Evident Baseless Info": {
+            "captured": 8388,
+            "unit_covered_total": 23197,
+            "unit_covered_recall": 0.3615984825624003
+          },
+          "Evident Conflict": {
+            "captured": 652,
+            "unit_covered_total": 2341,
+            "unit_covered_recall": 0.27851345578812475
+          },
+          "Subtle Baseless Info": {
+            "captured": 2258,
+            "unit_covered_total": 5528,
+            "unit_covered_recall": 0.408465991316932
+          }
+        }
+      },
+      "long": {
+        "response_auroc": 0.5759543918918919,
+        "per_generator": {
+          "0": {
+            "gold_captured": 27,
+            "gold_total": 682,
+            "review_units": 148,
+            "positive_review_units": 1,
+            "char_recall": 0.039589442815249266
+          },
+          "1": {
+            "gold_captured": 0,
+            "gold_total": 99,
+            "review_units": 208,
+            "positive_review_units": 0,
+            "char_recall": 0.0
+          },
+          "2": {
+            "gold_captured": 2712,
+            "gold_total": 7037,
+            "review_units": 282,
+            "positive_review_units": 23,
+            "char_recall": 0.3853915020605372
+          },
+          "3": {
+            "gold_captured": 3148,
+            "gold_total": 8000,
+            "review_units": 263,
+            "positive_review_units": 26,
+            "char_recall": 0.3935
+          },
+          "4": {
+            "gold_captured": 4857,
+            "gold_total": 10280,
+            "review_units": 385,
+            "positive_review_units": 45,
+            "char_recall": 0.47247081712062255
+          },
+          "5": {
+            "gold_captured": 1968,
+            "gold_total": 5237,
+            "review_units": 187,
+            "positive_review_units": 16,
+            "char_recall": 0.3757876646935268
+          }
+        },
+        "annotation_types": {
+          "Evident Baseless Info": {
+            "captured": 9169,
+            "unit_covered_total": 23197,
+            "unit_covered_recall": 0.39526662930551365
+          },
+          "Evident Conflict": {
+            "captured": 649,
+            "unit_covered_total": 2341,
+            "unit_covered_recall": 0.27723195215719776
+          },
+          "Subtle Baseless Info": {
+            "captured": 2894,
+            "unit_covered_total": 5528,
+            "unit_covered_recall": 0.5235166425470333
+          }
+        }
+      },
+      "evidence": {
+        "response_auroc": 0.8022297297297297,
+        "per_generator": {
+          "0": {
+            "gold_captured": 62,
+            "gold_total": 682,
+            "review_units": 12,
+            "positive_review_units": 1,
+            "char_recall": 0.09090909090909091
+          },
+          "1": {
+            "gold_captured": 0,
+            "gold_total": 99,
+            "review_units": 0,
+            "positive_review_units": 0,
+            "char_recall": 0.0
+          },
+          "2": {
+            "gold_captured": 4333,
+            "gold_total": 7037,
+            "review_units": 280,
+            "positive_review_units": 45,
+            "char_recall": 0.615745346028137
+          },
+          "3": {
+            "gold_captured": 4728,
+            "gold_total": 8000,
+            "review_units": 269,
+            "positive_review_units": 45,
+            "char_recall": 0.591
+          },
+          "4": {
+            "gold_captured": 7053,
+            "gold_total": 10280,
+            "review_units": 642,
+            "positive_review_units": 80,
+            "char_recall": 0.6860894941634241
+          },
+          "5": {
+            "gold_captured": 3926,
+            "gold_total": 5237,
+            "review_units": 270,
+            "positive_review_units": 49,
+            "char_recall": 0.749665839220928
+          }
+        },
+        "annotation_types": {
+          "Evident Baseless Info": {
+            "captured": 14540,
+            "unit_covered_total": 23197,
+            "unit_covered_recall": 0.6268051903263353
+          },
+          "Evident Conflict": {
+            "captured": 1005,
+            "unit_covered_total": 2341,
+            "unit_covered_recall": 0.42930371636052966
+          },
+          "Subtle Baseless Info": {
+            "captured": 4557,
+            "unit_covered_total": 5528,
+            "unit_covered_recall": 0.8243487698986975
+          }
+        }
+      },
+      "extension": {
+        "response_auroc": 0.8166469594594594,
+        "per_generator": {
+          "0": {
+            "gold_captured": 65,
+            "gold_total": 682,
+            "review_units": 27,
+            "positive_review_units": 2,
+            "char_recall": 0.09530791788856305
+          },
+          "1": {
+            "gold_captured": 0,
+            "gold_total": 99,
+            "review_units": 0,
+            "positive_review_units": 0,
+            "char_recall": 0.0
+          },
+          "2": {
+            "gold_captured": 4739,
+            "gold_total": 7037,
+            "review_units": 284,
+            "positive_review_units": 50,
+            "char_recall": 0.6734403865283501
+          },
+          "3": {
+            "gold_captured": 4907,
+            "gold_total": 8000,
+            "review_units": 266,
+            "positive_review_units": 47,
+            "char_recall": 0.613375
+          },
+          "4": {
+            "gold_captured": 6688,
+            "gold_total": 10280,
+            "review_units": 625,
+            "positive_review_units": 78,
+            "char_recall": 0.6505836575875487
+          },
+          "5": {
+            "gold_captured": 3960,
+            "gold_total": 5237,
+            "review_units": 271,
+            "positive_review_units": 53,
+            "char_recall": 0.7561581057857552
+          }
+        },
+        "annotation_types": {
+          "Evident Baseless Info": {
+            "captured": 15003,
+            "unit_covered_total": 23197,
+            "unit_covered_recall": 0.64676466784498
+          },
+          "Evident Conflict": {
+            "captured": 1059,
+            "unit_covered_total": 2341,
+            "unit_covered_recall": 0.45237078171721484
+          },
+          "Subtle Baseless Info": {
+            "captured": 4297,
+            "unit_covered_total": 5528,
+            "unit_covered_recall": 0.777315484804631
+          }
+        }
+      },
+      "variation": {
+        "response_auroc": 0.7629011824324324,
+        "per_generator": {
+          "0": {
+            "gold_captured": 0,
+            "gold_total": 682,
+            "review_units": 17,
+            "positive_review_units": 0,
+            "char_recall": 0.0
+          },
+          "1": {
+            "gold_captured": 0,
+            "gold_total": 99,
+            "review_units": 0,
+            "positive_review_units": 0,
+            "char_recall": 0.0
+          },
+          "2": {
+            "gold_captured": 3030,
+            "gold_total": 7037,
+            "review_units": 261,
+            "positive_review_units": 31,
+            "char_recall": 0.43058121358533463
+          },
+          "3": {
+            "gold_captured": 3875,
+            "gold_total": 8000,
+            "review_units": 241,
+            "positive_review_units": 43,
+            "char_recall": 0.484375
+          },
+          "4": {
+            "gold_captured": 4857,
+            "gold_total": 10280,
+            "review_units": 663,
+            "positive_review_units": 77,
+            "char_recall": 0.47247081712062255
+          },
+          "5": {
+            "gold_captured": 4009,
+            "gold_total": 5237,
+            "review_units": 291,
+            "positive_review_units": 57,
+            "char_recall": 0.7655146075997709
+          }
+        },
+        "annotation_types": {
+          "Evident Baseless Info": {
+            "captured": 11582,
+            "unit_covered_total": 23197,
+            "unit_covered_recall": 0.4992887011251455
+          },
+          "Evident Conflict": {
+            "captured": 928,
+            "unit_covered_total": 2341,
+            "unit_covered_recall": 0.3964117898334045
+          },
+          "Subtle Baseless Info": {
+            "captured": 3261,
+            "unit_covered_total": 5528,
+            "unit_covered_recall": 0.5899059334298119
+          }
+        }
+      },
+      "answer": {
+        "response_auroc": 0.8022297297297297,
+        "per_generator": {
+          "0": {
+            "gold_captured": 0,
+            "gold_total": 682,
+            "review_units": 0,
+            "positive_review_units": 0,
+            "char_recall": 0.0
+          },
+          "1": {
+            "gold_captured": 0,
+            "gold_total": 99,
+            "review_units": 0,
+            "positive_review_units": 0,
+            "char_recall": 0.0
+          },
+          "2": {
+            "gold_captured": 1038,
+            "gold_total": 7037,
+            "review_units": 202,
+            "positive_review_units": 14,
+            "char_recall": 0.1475060395054711
+          },
+          "3": {
+            "gold_captured": 1767,
+            "gold_total": 8000,
+            "review_units": 158,
+            "positive_review_units": 22,
+            "char_recall": 0.220875
+          },
+          "4": {
+            "gold_captured": 2884,
+            "gold_total": 10280,
+            "review_units": 845,
+            "positive_review_units": 44,
+            "char_recall": 0.28054474708171206
+          },
+          "5": {
+            "gold_captured": 2290,
+            "gold_total": 5237,
+            "review_units": 268,
+            "positive_review_units": 40,
+            "char_recall": 0.43727324804277257
+          }
+        },
+        "annotation_types": {
+          "Evident Baseless Info": {
+            "captured": 5765,
+            "unit_covered_total": 23197,
+            "unit_covered_recall": 0.24852351597189293
+          },
+          "Evident Conflict": {
+            "captured": 392,
+            "unit_covered_total": 2341,
+            "unit_covered_recall": 0.16744980777445537
+          },
+          "Subtle Baseless Info": {
+            "captured": 1822,
+            "unit_covered_total": 5528,
+            "unit_covered_recall": 0.3295947901591896
+          }
+        }
+      }
+    }
+  }
+}
