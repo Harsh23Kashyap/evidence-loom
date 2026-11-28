@@ -1,0 +1,7 @@
+{
+  "qa_label_bounds_and_text_parity": true,
+  "errors": [],
+  "boolean_flag_integrity": true,
+  "bad_flags": [],
+  "scope": "Acquisition integrity only. No prevalence/feature/fit/queue/outcome metrics calculated."
+}

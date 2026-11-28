@@ -1,0 +1,158 @@
+{
+  "schema": "evidence-loom/acquisition-ledger-v1",
+  "outcome_scoring_started": false,
+  "raw_records": [
+    {
+      "path": "source/papers/chainforge-v3.pdf",
+      "role": "central_paper",
+      "bytes": 3674242,
+      "sha256": "8b5108d287d3a09c906dfb9b1dfa16d72e960c7195e65a9927486ef3dc355c1a",
+      "coverage": "18pages; all extracted text through EOF; visual pages1,3,5,6,7,8,10,13,16,18 cover7figures/3tables",
+      "public_raw_inclusion": false
+    },
+    {
+      "path": "source/papers/ragtruth-acl2024.pdf",
+      "role": "supporting_paper",
+      "bytes": 1020530,
+      "sha256": "17afb377ca5ea8cf672efa9a95fca5889713e94c6fd0355f89f8e01651ddfd4d",
+      "coverage": "17pages; all extracted text through EOF; page15annotation interface visually inspected",
+      "public_raw_inclusion": false
+    },
+    {
+      "path": "source/artifact/ChainForge-22af5549a3c154505ab92880fb7be9753c67ed4f/LICENSE.md",
+      "role": "native_license",
+      "bytes": 1067,
+      "sha256": "ecfadf85c25c187eff6a1637323805c0b149525670009a4ef300faf6203c8b46",
+      "coverage": "full EOF",
+      "public_raw_inclusion": false
+    },
+    {
+      "path": "source/artifact/ChainForge-22af5549a3c154505ab92880fb7be9753c67ed4f/README.md",
+      "role": "native_readme",
+      "bytes": 16242,
+      "sha256": "4e6cc3d0bcad418ae16e6600013d4f8d327f8da6f6923dc156722a1c3d8d64d6",
+      "coverage": "full EOF",
+      "public_raw_inclusion": false
+    },
+    {
+      "path": "source/artifact/ChainForge-22af5549a3c154505ab92880fb7be9753c67ed4f/setup.py",
+      "role": "native_package",
+      "bytes": 3706,
+      "sha256": "8095b87a428d639050b2100fbcc33b357df736b113a579e3badd2006f4a3074d",
+      "coverage": "full EOF",
+      "public_raw_inclusion": false
+    },
+    {
+      "path": "source/artifact/ChainForge-22af5549a3c154505ab92880fb7be9753c67ed4f/chainforge/react-server/package.json",
+      "role": "native_package",
+      "bytes": 5141,
+      "sha256": "de9a9ac1ec79fbf32aab548f5779fb89f366d033175a77a14e75247c480428f6",
+      "coverage": "full EOF",
+      "public_raw_inclusion": false
+    },
+    {
+      "path": "source/artifact/ChainForge-22af5549a3c154505ab92880fb7be9753c67ed4f/chainforge/react-server/src/backend/typing.ts",
+      "role": "native_schema",
+      "bytes": 15204,
+      "sha256": "970a86c66e0cf0512ff0dcea8888d424148f72c1ac089a10c115182b3e1aee09",
+      "coverage": "full EOF450lines",
+      "public_raw_inclusion": false
+    },
+    {
+      "path": "source/artifact/ChainForge-22af5549a3c154505ab92880fb7be9753c67ed4f/chainforge/react-server/src/backend/responseGrid.ts",
+      "role": "native_runtime",
+      "bytes": 17278,
+      "sha256": "9464feaaaf3f253bdf44bea3352e0b358dbbcd95e45f4a84a7bdfc1bb0534643",
+      "coverage": "full EOF561lines by producer and independent reviewer; only type imports",
+      "public_raw_inclusion": false
+    },
+    {
+      "path": "source/artifact/ChainForge-22af5549a3c154505ab92880fb7be9753c67ed4f/chainforge/examples/no-key-starter.cforge",
+      "role": "native_saved_cache",
+      "bytes": 103043,
+      "sha256": "7d9f5d27433e508db1cc07d6bfba012c1a1de3ffa0dcc29a84ab4940dc7ba720",
+      "coverage": "safe parse all JSON, designated evaluated array24objects; rawtext/evaluator strings not executed",
+      "public_raw_inclusion": false
+    },
+    {
+      "path": "source/artifact/ChainForge-22af5549a3c154505ab92880fb7be9753c67ed4f/chainforge/examples/evaluate-rag-pipeline.cfzip",
+      "role": "native_saved_cache",
+      "bytes": 408673,
+      "sha256": "68c67a52c14bc03345ff6cc100cb6021133141147913d492dd9313f5e30502a3",
+      "coverage": "safe ZIP/schema parse, oneflow.json; designated evaluated array20objects; no code execution",
+      "public_raw_inclusion": false
+    },
+    {
+      "path": "source/artifact/ChainForge-22af5549a3c154505ab92880fb7be9753c67ed4f/chainforge/examples/chainforge-docs.cfzip",
+      "role": "native_saved_cache",
+      "bytes": 255349,
+      "sha256": "d658d22ce7eb70971d5fcf7af3cce4adbd98453ecc6c84c36bfb2362d01fde07",
+      "coverage": "safe ZIP/schema parse, oneflow.json; designated evaluated array20objects; no code execution",
+      "public_raw_inclusion": false
+    },
+    {
+      "path": "source/ragtruth/LICENSE",
+      "role": "dataset_license",
+      "bytes": 1071,
+      "sha256": "b7fd7d6bdfe0cbba63c63a310914beb4a4acb8bf08da73849219f45385f5b244",
+      "coverage": "full EOF; no assumed third-party article relicense",
+      "public_raw_inclusion": false
+    },
+    {
+      "path": "source/ragtruth/README.md",
+      "role": "dataset_readme",
+      "bytes": 21234,
+      "sha256": "3686178d505a38cb20a94827917369bcb9d0aa44cf5154d7ddbac740ee06628d",
+      "coverage": "full EOF",
+      "public_raw_inclusion": false
+    },
+    {
+      "path": "data/ragtruth/response.jsonl",
+      "role": "private_raw_dataset",
+      "bytes": 21458735,
+      "sha256": "e4c2e4ac24fff676d8984cc61c35d791612fadc58015335d97dd632375e18073",
+      "coverage": "all17790rows schema/ID/split parsed;989QA grouped and annotation integrity checked; no detector or outcome metrics",
+      "public_raw_inclusion": false
+    },
+    {
+      "path": "data/ragtruth/source_info.jsonl",
+      "role": "private_raw_dataset",
+      "bytes": 15117971,
+      "sha256": "0dffc26ea9f3c1c3d7c7e8336b56ef1646e3cec876edffcca3c9c624d12d578b",
+      "coverage": "all2965rows schema/ID parsed;989QA contexts marker/exact/near duplicate checked; no outcome selection",
+      "public_raw_inclusion": false
+    }
+  ],
+  "central_revision": "22af5549a3c154505ab92880fb7be9753c67ed4f",
+  "dataset_revision": "c103204b9ce28d6bbad859304bf30de72b8ed8fe",
+  "input_counts": {
+    "source_rows": 2965,
+    "response_rows": 17790,
+    "qa_sources": 989,
+    "qa_answers": 5934,
+    "fit_sources": 587,
+    "development_sources": 252,
+    "test_sources": 150
+  },
+  "audit_records": [
+    {
+      "path": "analysis/ragtruth-schema.json",
+      "sha256": "bc057e8c2f6aefc0dec3945173de9818ebb8794f3317b11312b5eb0612cdada3"
+    },
+    {
+      "path": "analysis/duplicate-audit.json",
+      "sha256": "f4833eacd528f766e03585855b0415949f5de7a03970664bba9b0890fe7c7382"
+    },
+    {
+      "path": "analysis/annotation-integrity.json",
+      "sha256": "979a884120294513d1f73ae97816800bd5aa739be5eb484f2b7355e9a1eb0c80"
+    }
+  ],
+  "nonclaims": [
+    "No full559file repository read",
+    "No code executed from saved evaluator strings",
+    "No label prevalence or model/queue outcomes inspected",
+    "No human study",
+    "No public rawtext rights inferred from root MIT"
+  ]
+}
