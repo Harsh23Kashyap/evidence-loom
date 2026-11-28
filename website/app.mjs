@@ -370,4 +370,3 @@ document.addEventListener("ui-content-restored", setPreferences);
 setPreferences();
 renderWorkbench();
 startRecordedStudy({ notify, downloadJson });
-replay();
