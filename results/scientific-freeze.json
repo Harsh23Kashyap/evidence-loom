@@ -1,0 +1,197 @@
+{
+  "schema": "evidence-loom/scientific-freeze-v1",
+  "frozen_at_utc": "2026-11-28T03:55:15.354347+00:00",
+  "boundary": "Input integrity/cohort/random-plan preparation and authored fixtures only. No released feature scoring, model fits, development choices or held-out outcomes observed.",
+  "runtime": {
+    "python": "3.14.7",
+    "numpy": "2.4.4",
+    "node": "v24.4.0"
+  },
+  "files": [
+    {
+      "path": "PROTOCOL.md",
+      "bytes": 16149,
+      "sha256": "69fd9964f284a1112eb990257463c7d5f368425229f69122e2ffc8df7b81a96a"
+    },
+    {
+      "path": "AMENDMENTS.md",
+      "bytes": 2464,
+      "sha256": "878fa209e4a89c1f45947190bbf2a80a80969d399c21a4336961899572070a15"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 13,
+      "sha256": "e5f223cf307a68a2b0f25aba3e415f62caa06e2fdd7cf008f901af18dd6e31aa"
+    },
+    {
+      "path": "src/data.py",
+      "bytes": 4151,
+      "sha256": "e5ab89cf473ba4a422bbdb4d00dda2850022d0470b003fb77634b7f450ff6518"
+    },
+    {
+      "path": "src/text.py",
+      "bytes": 5624,
+      "sha256": "c271c9ea7760609019bb84b3a0a52fb283b8ca303ace72b0cb556b40acffd9be"
+    },
+    {
+      "path": "src/model.py",
+      "bytes": 3502,
+      "sha256": "5c1b1d9afdb956589ec2abb3291fbad19b2d5f6e407c3a74c02c518b0aa5bc8c"
+    },
+    {
+      "path": "src/metrics.py",
+      "bytes": 2259,
+      "sha256": "26e54a4001d64b53d3a2689b22a1ba9ea07ae6110e70d3fa17f2ab13dd0e39bd"
+    },
+    {
+      "path": "src/queue.py",
+      "bytes": 3737,
+      "sha256": "baff94d1a010f3e669424a6528f59d9000c1421125128a8f51516fb8a87b29c1"
+    },
+    {
+      "path": "src/study.py",
+      "bytes": 16760,
+      "sha256": "933e5e86ed3827771eaa153c2a620422d1addaed607944b8d4ceed82b6e560b5"
+    },
+    {
+      "path": "src/descriptive.py",
+      "bytes": 3807,
+      "sha256": "82765ae49ce4e5395e4b6a534c2cf1e6b52ffa4367cc77e14bf049af11d10768"
+    },
+    {
+      "path": "src/chainforge.mjs",
+      "bytes": 3786,
+      "sha256": "59cc6e3695200871b1948eddf4f6969d07e76adb6190e79cc2490da910625a23"
+    },
+    {
+      "path": "scripts/prepare.py",
+      "bytes": 2328,
+      "sha256": "f88ea649afc891fb36dac793949d8b2b3bfdfbf50a9ad674f3b974ce05862897"
+    },
+    {
+      "path": "scripts/seal_development.py",
+      "bytes": 1151,
+      "sha256": "0e7c0a277a8cc53f3d81c85f23804e430ee890c191394e05074bb2c607e91b56"
+    },
+    {
+      "path": "scripts/check_results.py",
+      "bytes": 47992,
+      "sha256": "3a8e5aad19cd10ed0cfd9f9f7c9ba98f532bd00bb1e997963c89b562d2bdbbc5"
+    },
+    {
+      "path": "scripts/check_native.py",
+      "bytes": 10297,
+      "sha256": "44572a2d137d82d2063659d62c9b984973bb6d29447c6770eca0a337537f003b"
+    },
+    {
+      "path": "scripts/native_parity.mjs",
+      "bytes": 705,
+      "sha256": "44a97fdc1ecac90183873cfebfc67ba778a0120584fc411ac8e989b6cf04f37e"
+    },
+    {
+      "path": "scripts/freeze.py",
+      "bytes": 4321,
+      "sha256": "986ee501b70129c7d7b3cd438a8aecd301cc6fbd96b7ceda344f139d9b4866c2"
+    },
+    {
+      "path": "tests/test_core.py",
+      "bytes": 11761,
+      "sha256": "76e51960e3e7c00c2a32003bff17ce9c15916ac747e5bb79513220fbc3478998"
+    },
+    {
+      "path": "tests/test_validation.py",
+      "bytes": 24306,
+      "sha256": "68342418ec8732fea66d446654e14d5d80671e900904c48f1e0cf8c200aafde8"
+    },
+    {
+      "path": "tests/test_adapter.mjs",
+      "bytes": 2347,
+      "sha256": "84907003fa1b4aecd2d0aa4f373e8a92f79dd3489459cb191b5fe10ec46a0d26"
+    },
+    {
+      "path": "vendor/chainforge-response-grid.ts",
+      "bytes": 17278,
+      "sha256": "9464feaaaf3f253bdf44bea3352e0b358dbbcd95e45f4a84a7bdfc1bb0534643"
+    },
+    {
+      "path": "vendor/CHAINFORGE-LICENSE.md",
+      "bytes": 1067,
+      "sha256": "ecfadf85c25c187eff6a1637323805c0b149525670009a4ef300faf6203c8b46"
+    },
+    {
+      "path": "results/cohorts.json",
+      "bytes": 13084,
+      "sha256": "8dcd069058bb59b7b24f7c6245ac14cedba8cf5e194f6957e4993894ce315d90"
+    },
+    {
+      "path": "results/bootstrap-plan.json",
+      "bytes": 2952965,
+      "sha256": "95d92dfa1b19e2ecef573d89a0cb877af3a95c9f90bd777452aaf42fb4bae6f2"
+    }
+  ],
+  "private_inputs": [
+    {
+      "path": "source/papers/chainforge-v3.pdf",
+      "bytes": 3674242,
+      "sha256": "8b5108d287d3a09c906dfb9b1dfa16d72e960c7195e65a9927486ef3dc355c1a"
+    },
+    {
+      "path": "source/papers/ragtruth-acl2024.pdf",
+      "bytes": 1020530,
+      "sha256": "17afb377ca5ea8cf672efa9a95fca5889713e94c6fd0355f89f8e01651ddfd4d"
+    },
+    {
+      "path": "data/ragtruth/source_info.jsonl",
+      "bytes": 15117971,
+      "sha256": "0dffc26ea9f3c1c3d7c7e8336b56ef1646e3cec876edffcca3c9c624d12d578b"
+    },
+    {
+      "path": "data/ragtruth/response.jsonl",
+      "bytes": 21458735,
+      "sha256": "e4c2e4ac24fff676d8984cc61c35d791612fadc58015335d97dd632375e18073"
+    },
+    {
+      "path": "source/artifact/ChainForge-22af5549a3c154505ab92880fb7be9753c67ed4f/chainforge/react-server/src/backend/responseGrid.ts",
+      "bytes": 17278,
+      "sha256": "9464feaaaf3f253bdf44bea3352e0b358dbbcd95e45f4a84a7bdfc1bb0534643"
+    },
+    {
+      "path": "source/artifact/ChainForge-22af5549a3c154505ab92880fb7be9753c67ed4f/LICENSE.md",
+      "bytes": 1067,
+      "sha256": "ecfadf85c25c187eff6a1637323805c0b149525670009a4ef300faf6203c8b46"
+    },
+    {
+      "path": "source/artifact/ChainForge-22af5549a3c154505ab92880fb7be9753c67ed4f/chainforge/examples/no-key-starter.cforge",
+      "bytes": 103043,
+      "sha256": "7d9f5d27433e508db1cc07d6bfba012c1a1de3ffa0dcc29a84ab4940dc7ba720"
+    },
+    {
+      "path": "source/artifact/ChainForge-22af5549a3c154505ab92880fb7be9753c67ed4f/chainforge/examples/evaluate-rag-pipeline.cfzip",
+      "bytes": 408673,
+      "sha256": "68c67a52c14bc03345ff6cc100cb6021133141147913d492dd9313f5e30502a3"
+    },
+    {
+      "path": "source/artifact/ChainForge-22af5549a3c154505ab92880fb7be9753c67ed4f/chainforge/examples/chainforge-docs.cfzip",
+      "bytes": 255349,
+      "sha256": "d658d22ce7eb70971d5fcf7af3cce4adbd98453ecc6c84c36bfb2362d01fde07"
+    },
+    {
+      "path": "analysis/annotation-integrity.json",
+      "bytes": 217,
+      "sha256": "979a884120294513d1f73ae97816800bd5aa739be5eb484f2b7355e9a1eb0c80"
+    },
+    {
+      "path": "analysis/duplicate-audit.json",
+      "bytes": 27038,
+      "sha256": "f4833eacd528f766e03585855b0415949f5de7a03970664bba9b0890fe7c7382"
+    },
+    {
+      "path": "analysis/source-intake-ledger.json",
+      "bytes": 6522,
+      "sha256": "f9664feb303418af09b421c0c901eefaae1450394ab89d6ba985ea17739a21c7"
+    }
+  ],
+  "ranking": "round(float(score),10), Python half-even; raw scores retained; exact ID/start ties",
+  "provenance": "Independent checker by NYU lane; producer by UIUC/Cornell lane; parent protocol/freeze review. All pre-score findings resolved before this manifest.",
+  "publication_scope": "This binds relative source metadata only. Private input bytes, acquisition files, papers and QA are not redistributed."
+}

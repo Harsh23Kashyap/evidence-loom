@@ -1,0 +1,13 @@
+source/
+analysis/
+data/
+results/private/
+results/completion-fragment.json
+website/qa/
+website/dist/
+website/node_modules/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.ruff_cache/
