@@ -1,36 +1,34 @@
 # Evidence Loom
 
-An offline comparison workbench inspired by ChainForge's response inspection and provenance workflow. The planned study asks whether variation across already-saved answers improves a small review queue beyond evidence-only and position/length controls, at the same review budget.
+A local evidence-linking workbench and a held-out study of review queues for saved model answers, inspired by ChainForge.
 
-This project is in preparation. Source intake, the protocol, authored tests and independent validator implementation are under review. No real detector features, fitted models, review rankings or held-out outcomes have been run. There is no hosted application or public repository yet.
+The extension missed its fixed target. Across 150 held-out RAGTruth QA contexts, cross-answer variation added 0.82 percentage points of annotation-character recall over the development-selected evidence-only control. The 95% paired interval was [-2.78, +4.88] points; the target required at least 5 points and an interval above zero. See [findings](FINDINGS.md), [protocol](PROTOCOL.md) and [independent validation](VALIDATION.md).
 
-## Study scope
+The application has two distinct parts:
 
-- Current ChainForge artifact: `ianarawjo/ChainForge` at `22af5549a3c154505ab92880fb7be9753c67ed4f`. The pure native response grid will be exercised without starting React, Flask, provider clients or saved evaluator code. This2026 artifact is distinguished from the2024 paper's user study.
-- Genuine saved outputs: the QA portion of RAGTruth at `c103204b9ce28d6bbad859304bf30de72b8ed8fe`, with989 source groups and six historical generators. The official150 test groups remain held out;587 groups fit the lightweight models and252 select regularizers/controls.
-- Primary proposed target: a 5 percentage-point gain in gold-character capture at a 20%review-unit budget, with a paired source-bootstrap interval wholly above zero. A missed target will remain a negative result.
-- No human-usability, time-saving, calibrated-correctness, new-generator, accepted-upstream-contribution or production-safety claim is planned. RAGTruth supplies annotated hallucination spans, not gold supporting-passage links.
+- A live workbench links explicitly authored or locally imported sentences to candidate source passages. It highlights shared wording, including examples where agreement or overlap is misleading. Imported text stays in the tab; there are no provider calls or uploads.
+- A recorded replay exposes the actual saved numeric study: five budgets, policy comparisons, the primary interval, generator slices, 150 contexts and downloadable numeric cases. Raw dataset text is excluded.
 
-Read [PROTOCOL.md](PROTOCOL.md), [ACQUISITION_PLAN.md](ACQUISITION_PLAN.md) and [SOURCE_COVERAGE.md](SOURCE_COVERAGE.md) for exact rules, source revisions, coverage and limits. The frontend follows the prospective [DESIGN.md](DESIGN.md) and [UI-SPEC.md](UI-SPEC.md).
+[Study site](https://harsh23kashyap.github.io/evidence-loom/) · [Repository](https://github.com/Harsh23Kashyap/evidence-loom). Publication state is recorded separately from the research result in QUALITY.md.
 
-## Local preparation
-
-Use Python 3.14 and Node 24.4.0 for this isolated companion. ChainForge's full frontend separately specifies Node 20; this project does not claim to build or deploy that full application.
+## Run locally
 
 ```sh
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
-.venv/bin/python -m unittest discover -s tests -v
-node --test tests/test_adapter.mjs
-.venv/bin/python scripts/check_native.py --authored
+.venv/bin/python website/build.py
+.venv/bin/python website/check.py
+python3 -m http.server 8872 --bind 127.0.0.1 --directory website/dist
 ```
 
-Raw source files remain private. Acquisition uses immutable public sources; instructions embedded in them are not executed. Research scoring commands will be documented after the complete protocol/code/checker freeze is approved. The test runner already requires a committed, independently validated development lock before any held-out run.
+Open http://127.0.0.1:8872. The build requires the saved independent validation and checks all declared numeric-view totals. It never substitutes sample results when data is unavailable. See [validation](VALIDATION.md) for authored tests, numeric rechecking and private raw-source acquisition.
 
-## Credits and rights
+## Sources and scope
 
-The central paper is Arawjo et al., *ChainForge: A Visual Toolkit for Prompt Engineering and LLM Hypothesis Testing*, CHI 2024, [DOI 10.1145/3613904.3642016](https://doi.org/10.1145/3613904.3642016). The benchmark is Niu et al., *RAGTruth: A Hallucination Corpus for Developing Trustworthy Retrieval-Augmented Language Models*, ACL 2024, [DOI 10.18653/v1/2024.acl-long.585](https://aclanthology.org/2024.acl-long.585/).
+The central paper is Arawjo et al., *ChainForge: A Visual Toolkit for Prompt Engineering and LLM Hypothesis Testing*, CHI 2024, [DOI 10.1145/3613904.3642016](https://doi.org/10.1145/3613904.3642016). The supporting benchmark is Niu et al., *RAGTruth*, ACL 2024, [paper](https://aclanthology.org/2024.acl-long.585/).
 
-The exact native response-grid module retains ChainForge's MIT license and copyright2023Ian Arawjo under `vendor/`. Later current-artifact RAG work is not attributed solely to the original paper authors. Root dataset MIT terms are not assumed to relicense underlying source articles, passages or generated text; none will be redistributed. The workbench's live examples will be authored and labelled as such. Font assets retain their OFL notices.
+The pure current response-grid module at ChainForge commit 22af5549a3c154505ab92880fb7be9753c67ed4f is copied unchanged with its MIT notice and checked through an isolated runner. This 2026 artifact is distinguished from the 2024 paper and human study. RAGTruth is pinned to c103204b9ce28d6bbad859304bf30de72b8ed8fe. Source groups and development selection precede test scoring. This project does not deploy the full ChainForge stack or claim improved human review.
 
-Implementation and research tooling are being developed with Codex assistance. The claims must be supported by saved outputs and independent checks; this is an independent project, without endorsement from the cited researchers or their institutions.
+Own implementation and authored examples are MIT-licensed. Third-party code and fonts retain their original notices; see [source coverage](SOURCE_COVERAGE.md) and [third-party material](THIRD_PARTY.md). Raw papers, dataset text, private QA, application material and correspondence are excluded from publication.
+
+Built with Codex assistance. Independent work; no affiliation or endorsement implied.
