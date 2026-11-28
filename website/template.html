@@ -1,0 +1,571 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="An evidence-linking workbench and a held-out study of review queues for saved model answers."
+    />
+    <meta name="theme-color" content="#f7f8f4" />
+    <title>Evidence Loom — inspect the source behind an answer</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="assets/fonts/atkinson-next.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="assets/fonts/barlow-semibold.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <style id="ui-page-styles">
+      /* PAGE_STYLES */
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#workbench-title">Skip to the workbench</a>
+    <main id="ui-content">
+      <header class="page-header">
+        <a class="brand" href="#top"
+          ><svg viewBox="0 0 32 32" aria-hidden="true">
+            <path d="M5 7c10 0 12 18 22 18M5 16h22M5 25C15 25 17 7 27 7" /></svg
+          ><span>Evidence Loom</span></a
+        >
+        <nav aria-label="Page sections">
+          <a href="#workbench">Workbench</a><a href="#study">Study</a
+          ><a href="#methods">Sources</a>
+        </nav>
+        <div class="header-actions">
+          <button type="button" id="motion-toggle" aria-pressed="true">
+            Motion on</button
+          ><button type="button" id="theme-toggle" aria-pressed="false">
+            Dark theme
+          </button>
+        </div>
+      </header>
+      <section class="opening" id="top" aria-labelledby="page-title">
+        <div class="opening-copy">
+          <p class="section-label">An independent ChainForge companion</p>
+          <h1 id="page-title">Answer review,<br />sentence by sentence.</h1>
+          <p class="lede">
+            Keep the source in view. Compare what different answers choose to
+            say.
+          </p>
+          <a class="primary-link" href="#workbench"
+            >Follow a sentence <span aria-hidden="true">↓</span></a
+          >
+        </div>
+        <div class="opening-figure" data-moment="evidence-threads">
+          <svg
+            viewBox="0 0 560 320"
+            role="img"
+            aria-labelledby="hero-title hero-desc"
+          >
+            <title id="hero-title">Source threads meet an answer</title>
+            <desc id="hero-desc">
+              Three source strips connect to one selected sentence. Five
+              adjacent answer strips remain visible for comparison. This is an
+              authored diagram of the interface, not research data.
+            </desc>
+            <g class="hero-paper">
+              <rect x="22" y="38" width="126" height="54" rx="6" />
+              <rect x="22" y="132" width="126" height="54" rx="6" />
+              <rect x="22" y="226" width="126" height="54" rx="6" />
+            </g>
+            <g class="hero-lines">
+              <path
+                d="M38 55h70m-70 11h92m-92 11h52M38 149h84m-84 11h65m-65 11h91M38 243h60m-60 11h90m-90 11h77"
+              />
+            </g>
+            <g class="hero-thread">
+              <path d="M148 65C240 65 227 158 303 158" />
+              <path d="M148 159h155" />
+              <path d="M148 253C240 253 227 158 303 158" />
+            </g>
+            <rect
+              class="hero-selected"
+              x="303"
+              y="127"
+              width="210"
+              height="64"
+              rx="8"
+            />
+            <g class="hero-answer-lines">
+              <path d="M322 147h152m-152 15h118m-118 15h76" />
+            </g>
+            <g class="hero-variants">
+              <path
+                d="M334 44h156M334 74h122M334 104h145M334 222h150M334 252h106M334 282h140"
+              />
+            </g>
+            <g class="hero-knots">
+              <circle cx="148" cy="65" r="4" />
+              <circle cx="148" cy="159" r="4" />
+              <circle cx="148" cy="253" r="4" />
+              <circle cx="303" cy="158" r="5" />
+            </g>
+          </svg>
+          <div class="diagram-caption">
+            <span>Three sources</span
+            ><button type="button" id="replay-threads">
+              Replay the connection</button
+            ><span>Six answer variations</span>
+          </div>
+        </div>
+      </section>
+      <section
+        class="workbench section"
+        id="workbench"
+        aria-labelledby="workbench-title"
+      >
+        <div class="section-heading">
+          <div>
+            <p class="section-label">Try the interaction</p>
+            <h2 id="workbench-title" tabindex="-1">
+              Read a sentence. Find its source.
+            </h2>
+          </div>
+          <span class="authored-label" id="trace-kind">Authored example</span>
+        </div>
+        <p class="section-intro">
+          Select a sentence to compare its wording with three passages. Matching
+          words suggest where to look; they do not prove a claim is supported.
+        </p>
+        <fieldset class="example-picker">
+          <legend>Example</legend>
+          <label
+            ><input
+              type="radio"
+              id="example-numbers"
+              name="example"
+              value="numbers"
+              checked
+            /><span>A changed number</span></label
+          ><label
+            ><input
+              type="radio"
+              id="example-paraphrase"
+              name="example"
+              value="paraphrase"
+            /><span>A faithful paraphrase</span></label
+          ><label
+            ><input
+              type="radio"
+              id="example-agreement"
+              name="example"
+              value="agreement"
+            /><span>A shared mistake</span></label
+          >
+        </fieldset>
+        <p id="trace-question" class="caption trace-question"></p>
+        <div class="loom-board">
+          <div
+            class="source-strip"
+            id="source-strip"
+            role="group"
+            aria-label="Supplied passages"
+          ></div>
+          <div class="thread-bridge" aria-hidden="true">
+            <svg viewBox="0 0 900 100" preserveAspectRatio="none">
+              <path id="thread-0" d="M150 0C150 60 450 40 450 100" />
+              <path id="thread-1" d="M450 0v100" />
+              <path id="thread-2" d="M750 0C750 60 450 40 450 100" />
+            </svg>
+          </div>
+          <div class="selected-strip">
+            <span class="selection-kicker" id="selected-origin"></span>
+            <p id="selected-sentence"></p>
+            <div class="selected-metadata" id="selected-metadata"></div>
+          </div>
+          <div class="comparison-body">
+            <section class="answer-column" aria-labelledby="answer-heading">
+              <h3 id="answer-heading">Answer variations</h3>
+              <div id="answer-list"></div>
+            </section>
+            <div class="evidence-margin" role="group" aria-labelledby="passage-heading">
+              <div class="margin-heading">
+                <h3 id="passage-heading">Suggested source</h3>
+                <span id="passage-number"></span>
+              </div>
+              <p class="passage-text" id="passage-text"></p>
+              <p class="caption" id="link-caption"></p>
+              <div class="cue-key">
+                <span class="word-swatch" aria-hidden="true"></span>Shared
+                wording
+              </div>
+              <p class="small-note" id="example-lesson"></p>
+              <button type="button" id="next-sentence">
+                Next sentence <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="workbench-actions">
+          <label class="file-label" for="trace-file"
+            >Import a text trace<input
+              type="file"
+              id="trace-file"
+              accept="application/json,.json" /></label
+          ><button type="button" id="export-trace">Export this trace</button
+          ><button type="button" id="reset-trace">Reset example</button
+          ><span class="action-note">Local only. No upload or model call.</span>
+        </div>
+        <p id="import-error" class="error-text" role="alert" hidden></p>
+        <details class="editor-disclosure" id="trace-editor">
+          <summary>Edit the example text</summary>
+          <p class="caption">
+            Change a passage or answer, then inspect how the candidate links
+            change. These live examples have no benchmark accuracy claim.
+          </p>
+          <form id="trace-form">
+            <div id="passage-fields" class="passage-fields"></div>
+            <div id="answer-fields" class="answer-fields"></div>
+            <button type="submit" class="primary-button">
+              Apply text changes
+            </button>
+            <p id="text-error" class="error-text" role="alert" hidden></p>
+          </form>
+        </details>
+        <details class="format-note">
+          <summary>About trace imports and the ChainForge adapter</summary>
+          <p>
+            Export an example for the text-v1 format: one source, three passages
+            and one to six answers. Imports stay in this browser tab and are
+            limited to 128 KiB and 600 sentence units. The companion code also
+            checks ChainForge text-response grouping and score alignment; it
+            does not import or execute an entire upstream flow.
+          </p>
+          <p>
+            Live word links use a small Unicode word matcher. They are separate
+            from the frozen Python features and fitted scores in the recorded
+            experiment.
+          </p>
+        </details>
+      </section>
+      <section
+        class="recorded-study section"
+        id="study"
+        aria-labelledby="study-title"
+      >
+        <div class="section-heading">
+          <div>
+            <p class="section-label">Recorded experiment</p>
+            <h2 id="study-title">What changed in the review queue?</h2>
+          </div>
+          <span class="study-tag">Real saved outputs</span>
+        </div>
+        <p class="section-intro">
+          A source-grouped test of evidence-only controls and cross-answer
+          variation. The live examples above are separate from these records.
+        </p>
+        <div id="study-loading" class="study-message" role="status">
+          Loading recorded results…
+        </div>
+        <div id="study-error" class="study-message" hidden>
+          <p>The result file could not be loaded.</p>
+          <button type="button" id="retry-study">Retry results</button>
+        </div>
+        <div id="study-content" hidden>
+          <div class="result-lead">
+            <div>
+              <span class="caption">Primary recall difference</span>
+              <p class="primary-delta" id="primary-delta"></p>
+              <p id="primary-interval"></p>
+            </div>
+            <div class="result-conclusion">
+              <h3 id="primary-verdict"></h3>
+              <p id="primary-description"></p>
+              <p class="caption" id="study-counts"></p>
+            </div>
+          </div>
+          <figure class="interval-figure">
+            <div id="interval-chart"></div>
+            <figcaption>
+              Paired source-cluster bootstrap interval. The 5 percentage-point
+              target was fixed before scoring.
+            </figcaption>
+          </figure>
+          <div class="study-controls">
+            <fieldset id="budget-controls">
+              <legend>Review budget · fraction of sentence units</legend>
+              <label
+                ><input
+                  type="radio"
+                  id="budget-0-05"
+                  name="budget"
+                  value="0.05"
+                /><span>5%</span></label
+              ><label
+                ><input
+                  type="radio"
+                  id="budget-0-1"
+                  name="budget"
+                  value="0.1"
+                /><span>10%</span></label
+              ><label
+                ><input
+                  type="radio"
+                  id="budget-0-2"
+                  name="budget"
+                  value="0.2"
+                  checked
+                /><span>20% · primary</span></label
+              ><label
+                ><input
+                  type="radio"
+                  id="budget-0-3"
+                  name="budget"
+                  value="0.3"
+                /><span>30%</span></label
+              ><label
+                ><input
+                  type="radio"
+                  id="budget-0-5"
+                  name="budget"
+                  value="0.5"
+                /><span>50%</span></label
+              >
+            </fieldset>
+            <fieldset id="policy-controls">
+              <legend>Queue</legend>
+              <label
+                ><input
+                  type="radio"
+                  id="policy-extension"
+                  name="policy"
+                  value="extension"
+                  checked
+                /><span>Evidence + variation</span></label
+              ><label
+                ><input
+                  type="radio"
+                  id="policy-control"
+                  name="policy"
+                  value="control"
+                /><span id="control-label"
+                  >Strongest recorded control</span
+                ></label
+              ><label
+                ><input
+                  type="radio"
+                  id="policy-evidence"
+                  name="policy"
+                  value="evidence"
+                /><span>Evidence only</span></label
+              ><label
+                ><input
+                  type="radio"
+                  id="policy-variation"
+                  name="policy"
+                  value="variation"
+                /><span>Variation only · ablation</span></label
+              >
+            </fieldset>
+          </div>
+          <div class="research-figures">
+            <figure>
+              <div class="figure-heading">
+                <h3>Captured annotation characters</h3>
+                <span id="curve-value"></span>
+              </div>
+              <div class="chart-frame">
+                <div class="y-ticks" aria-hidden="true">
+                  <span>100%</span><span>50%</span><span>0%</span>
+                </div>
+                <div id="capture-chart"></div>
+                <div></div>
+                <div class="x-ticks" aria-hidden="true">
+                  <span>0%</span><span>25%</span><span>50%</span>
+                </div>
+              </div>
+              <figcaption>
+                Budget is counted in units. Reviewed character cost can differ
+                because sentence lengths vary.
+              </figcaption>
+            </figure>
+            <figure>
+              <div class="figure-heading"><h3>Where the budget went</h3></div>
+              <div id="cost-chart"></div>
+              <figcaption id="cost-caption"></figcaption>
+            </figure>
+          </div>
+          <details class="data-disclosure">
+            <summary>Read the chart values as a table</summary>
+            <div
+              class="table-scroll"
+              role="region"
+              aria-label="Review curve values"
+              tabindex="0"
+            >
+              <table id="curve-table">
+                <caption>
+                  Recorded policy values at each budget
+                </caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Budget</th>
+                    <th scope="col">Queue</th>
+                    <th scope="col">Character recall</th>
+                    <th scope="col">Reviewed characters</th>
+                    <th scope="col">Unit precision</th>
+                  </tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </details>
+          <div class="case-heading">
+            <div>
+              <h3>Inspect a held-out context</h3>
+              <p class="caption">
+                Actual IDs, offsets and scores; source and answer text are kept
+                out of the public bundle.
+              </p>
+            </div>
+            <label for="context-search"
+              >Find a context ID<input
+                id="context-search"
+                type="search"
+                placeholder="e.g. 14312"
+                autocomplete="off"
+            /></label>
+          </div>
+          <div class="context-rail" id="context-list"></div>
+          <div class="context-pagination">
+            <button type="button" id="contexts-back">Previous contexts</button
+            ><span id="context-count" role="status"></span
+            ><button type="button" id="contexts-next">Next contexts</button
+            ><button type="button" id="contexts-reset" hidden>
+              Reset filters
+            </button>
+          </div>
+          <div id="case-loading" class="study-message" role="status" hidden>
+            Loading the selected context…
+          </div>
+          <div id="case-error" class="study-message" hidden>
+            <p>This context file could not be loaded.</p>
+            <button type="button" id="retry-case">Retry context</button>
+          </div>
+          <div id="case-content" hidden>
+            <div class="case-toolbar">
+              <h4 id="case-title"></h4>
+              <div>
+                <button type="button" id="reveal-gold" aria-pressed="false">
+                  Show released annotations</button
+                ><button type="button" id="download-case">
+                  Download numeric case
+                </button>
+              </div>
+            </div>
+            <div id="case-summary" class="case-summary"></div>
+            <div class="numeric-case">
+              <div id="unit-list" class="unit-list"></div>
+              <div id="unit-detail" class="unit-detail" role="group" aria-label="Selected review unit"></div>
+            </div>
+            <div class="unit-pagination">
+              <button type="button" id="units-back">Previous units</button
+              ><span id="unit-count"></span
+              ><button type="button" id="units-next">Next units</button>
+            </div>
+          </div>
+          <details class="data-disclosure">
+            <summary>Generator-level results and limitations</summary>
+            <div id="generator-results"></div>
+            <p>
+              The test uses six historical generators on new contexts. It does
+              not establish performance for new models, new domains or a human
+              reviewer. An unlabelled unit is not certified correct.
+            </p>
+          </details>
+        </div>
+      </section>
+      <section
+        class="methods section"
+        id="methods"
+        aria-labelledby="methods-title"
+      >
+        <div class="section-heading">
+          <div>
+            <p class="section-label">How this connects to the research</p>
+            <h2 id="methods-title">A tool to inspect the choices.</h2>
+          </div>
+        </div>
+        <div class="method-columns">
+          <div>
+            <h3>Built from a real mechanism</h3>
+            <p>
+              ChainForge compares model responses while carrying their prompt
+              and evaluator context. This companion checks the current
+              artifact's native grouping and score association, then adds a
+              local evidence workbench and a bounded review-queue study.
+            </p>
+            <a href="https://doi.org/10.1145/3613904.3642016"
+              >Read the ChainForge paper ↗</a
+            >
+          </div>
+          <div>
+            <h3>Tested on saved outputs</h3>
+            <p>
+              RAGTruth supplies human-marked hallucination spans. All six
+              answers to a source stay in the same split. Model settings and the
+              strongest control are selected on development contexts before the
+              official test is opened.
+            </p>
+            <a href="https://aclanthology.org/2024.acl-long.585/"
+              >Read the RAGTruth paper ↗</a
+            >
+          </div>
+        </div>
+        <details>
+          <summary>What the study can and cannot establish</summary>
+          <p>
+            Character recall measures released annotation characters falling in
+            reviewed sentence units. The budget counts units, not human time.
+            Candidate evidence links are lexical suggestions, not gold support
+            links. This is not a repetition of ChainForge's human study, a new
+            entailment model or a demonstrated improvement in human review.
+          </p>
+          <p>
+            The original dataset text remains private. The public replay
+            contains numeric results and identifiers; the live workbench uses
+            explicitly authored examples or your own local input.
+          </p>
+        </details>
+        <p id="research-links" class="research-links" hidden></p>
+      </section>
+      <footer class="page-footer">
+        <span>Harsh Kashyap · built with Codex assistance</span
+        ><span>Independent work. No affiliation or endorsement implied.</span>
+      </footer>
+    </main>
+    <div
+      class="status-region"
+      id="app-status"
+      role="status"
+      aria-label="Workbench updates"
+    ></div>
+    <dialog id="reset-dialog" aria-labelledby="reset-title">
+      <div class="reset-panel">
+        <h2 id="reset-title">Reset the current trace?</h2>
+        <p>Your local text changes will be discarded.</p>
+        <div>
+          <button type="button" id="reset-cancel">Keep this trace</button
+          ><button type="button" id="reset-confirm" class="danger-button">
+            Reset example
+          </button>
+        </div>
+      </div>
+    </dialog>
+    <!-- EDITOR -->
+    <script type="module" src="app.mjs"></script>
+  </body>
+</html>
