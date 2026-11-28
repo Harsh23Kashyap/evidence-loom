@@ -9,7 +9,7 @@ The application has two distinct parts:
 - A live workbench links explicitly authored or locally imported sentences to candidate source passages. It highlights shared wording, including examples where agreement or overlap is misleading. Imported text stays in the tab; there are no provider calls or uploads.
 - A recorded replay exposes the actual saved numeric study: five budgets, policy comparisons, the primary interval, generator slices, 150 contexts and downloadable numeric cases. Raw dataset text is excluded.
 
-[Study site](https://harsh23kashyap.github.io/evidence-loom/) · [Repository](https://github.com/Harsh23Kashyap/evidence-loom). Publication state is recorded separately from the research result in QUALITY.md.
+[Study site](https://harsh23kashyap.github.io/evidence-loom/) · [Repository](https://github.com/Harsh23Kashyap/evidence-loom). The published app has verified CI and hosted assets. The dated mobile/desktop performance measurement and manual QA gaps are in QUALITY.md.
 
 ## Run locally
 
