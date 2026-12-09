@@ -31,4 +31,4 @@ The pure current response-grid module at ChainForge commit 22af5549a3c154505ab92
 
 Own implementation and authored examples are MIT-licensed. Third-party code and fonts retain their original notices; see [source coverage](SOURCE_COVERAGE.md) and [third-party material](THIRD_PARTY.md). Raw papers, dataset text, private QA, application material and correspondence are excluded from publication.
 
-Built with Codex assistance. Independent work; no affiliation or endorsement implied.
+Independent work; no affiliation or endorsement implied.
