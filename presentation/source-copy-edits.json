@@ -1,0 +1,22 @@
+{
+  "baseline": "d0075b8559d6c15499b713efcb45927bbb356d65",
+  "workflow": ".github/workflows/presentation-refresh.yml",
+  "files": {
+    "README.md": {
+      "before": "e05d158544b19655475414139f16af2f3700f09566bc91ae1a9495ac1bfec123",
+      "after": "0ae812c3eeb32824fa7a0e32ddfac5e4f6a13bc9f2c6c01ea717d8c10e5e9756"
+    },
+    "THIRD_PARTY.md": {
+      "before": "e95f007762a35ad3f6d45eb262af99be8b7b396e626a381fb3d53dcff15ab1bb",
+      "after": "6ad0d7ecc88caf5b485d90db242a446bc1c6c2059335c7dde2f64cd09dea9fcf"
+    },
+    "ui-src/template.html": {
+      "before": "3527b3020a71677407899b56d494767b4dadffd7568569020daef93184a3ca8b",
+      "after": "fb38fd1aee6b9cdc83f1c4640128137c4881e8a5a17bdb14a642d83b48746901"
+    },
+    "website/template.html": {
+      "before": "c35d82d9cfa5799062d6bd4539bada09f90c0df30f97a80cd4a98e3d35e8b7cf",
+      "after": "75e8ce0de2e412611689b9b5191d02c37e60d7139a1856b6ce296f5245aa12e5"
+    }
+  }
+}
