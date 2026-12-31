@@ -1,5 +1,7 @@
 # Evidence Loom
 
+[Interactive review](https://harsh23kashyap.github.io/evidence-loom/upgraded/)
+
 A local evidence-linking workbench and a held-out study of review queues for saved model answers, inspired by ChainForge.
 
 The extension missed its fixed target. Across 150 held-out RAGTruth QA contexts, cross-answer variation added 0.82 percentage points of annotation-character recall over the development-selected evidence-only control. The 95% paired interval was [-2.78, +4.88] points; the target required at least 5 points and an interval above zero. See [findings](FINDINGS.md), [protocol](PROTOCOL.md) and [independent validation](VALIDATION.md).
