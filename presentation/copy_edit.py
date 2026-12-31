@@ -1,6 +1,6 @@
 """Apply reviewed copy edits to HTML text without changing scripts or saved data."""
-from pathlib import base64
-import Path
+import base64
+from pathlib import Path
 from html.parser import HTMLParser
 import argparse, hashlib, json, re
 
