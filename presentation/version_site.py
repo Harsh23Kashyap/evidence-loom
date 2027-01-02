@@ -26,3 +26,34 @@ for p in root.rglob('index.html'):
  closing=closings[-1];t=t[:closing.start()]+nav+t[closing.start():];p.write_text(t)
 (root/'website-versions.json').write_text(json.dumps({'default':'original','original':'./','original_alias':'original/','updated':'upgraded/','scope':'Presentation routing only; original research records are retained.'},indent=2)+'\n')
 print('Original design is the default; updated application retained at upgraded/.')
+
+# Keep the upgraded study table regions operable with a keyboard.
+wrapper = 'table-wrap'
+labels = ['Saved cohort outcomes', 'Matching contexts in the current review']
+interaction = """<script>
+document.querySelectorAll('[data-keyboard-table]').forEach(region => {
+  region.addEventListener('keydown', event => {
+    if (event.target !== region || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+    if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+    if (region.scrollWidth <= region.clientWidth) return;
+    event.preventDefault();
+    region.scrollLeft += event.key === 'ArrowRight' ? 40 : -40;
+  });
+});
+</script>
+"""
+
+for page in (root / "upgraded/index.html",):
+    html = page.read_text()
+    marker = f'<div class="{wrapper}">'
+    sections = html.split(marker)
+    if len(sections) != len(labels) + 1:
+        raise ValueError(f"Unexpected table wrapper count in {page}")
+    html = sections[0] + "".join(
+        f'<div class="{wrapper}" data-keyboard-table role="region" tabindex="0" aria-label="{label}">{section}'
+        for label, section in zip(labels, sections[1:])
+    )
+    before, closing, after = html.rpartition("</body>")
+    if not closing:
+        raise ValueError(f"Missing closing body in {page}")
+    page.write_text(before + interaction + closing + after)
