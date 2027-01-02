@@ -144,6 +144,30 @@ def update_retry(root):
     return replacements
 
 
+def clarify_original_opening(source):
+    intro = 'Keep the source in view. Compare what different answers choose to\n            say.'
+    action = 'Follow a sentence'
+    study_target = 'id="study"\n        aria-labelledby="study-title"'
+    for marker in (intro, action, study_target):
+        assert source.count(marker) == 1, marker
+    source = source.replace(
+        intro,
+        'Compare a sentence with its source, then see what happens when answer variation helps prioritize review.',
+    ).replace(action, 'Compare a sentence with its source')
+    entry = 'class="primary-link" href="#workbench"'
+    assert source.count(entry) == 1
+    source = source.replace(entry, 'class="primary-link" href="#workbench-title"')
+    source = source.replace(study_target, 'id="study" tabindex="-1"\n        aria-labelledby="study-title"')
+    insertion = '</div>\n        <div class="opening-figure"'
+    assert source.count(insertion) == 1
+    return source.replace(
+        insertion,
+        '<p><a href="#study">See the held-out result</a>. Answer variation added '
+        '0.82 percentage points of recall over the evidence-only control, below the 5-point target.</p>\n'
+        '        ' + insertion,
+    )
+
+
 def main():
     parser=argparse.ArgumentParser();parser.add_argument('site');args=parser.parse_args();root=Path(args.site)
     assert (root/'index.html').is_file()
@@ -153,7 +177,10 @@ def main():
         old=path.read_text();new=CopyEditor(old).edited()
         for previous, current in sri.items():
             new = new.replace(previous, current)
-        if path.name == "index.html": new=visible_focus(new)
+        if path.name == "index.html":
+            if path.parent in (root, root / 'original'):
+                new = clarify_original_opening(new)
+            new = visible_focus(new)
         if new!=old:
             changes.append({'path':str(path.relative_to(root)),'before':digest(path),'after':hashlib.sha256(new.encode()).hexdigest()})
             path.write_text(new)
